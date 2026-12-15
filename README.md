@@ -43,7 +43,7 @@ sales_revenue_analytics_capstone/
 Open PowerShell in this project folder. Do not type the `PS ...>` prompt itself.
 
 ```powershell
-py -3.11 -m venv .venv
+py -3.13 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip
 pip install -r requirements.txt
