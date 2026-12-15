@@ -60,6 +60,10 @@ Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 .\.venv\Scripts\Activate.ps1
 ```
 
+## Dashboard
+<img width="1920" height="1080" alt="Screenshot (70)" src="https://github.com/user-attachments/assets/981be477-d9ad-464c-8917-c5ef4db18cd9" />
+
+
 ## SQL Server
 1. Run `sql/01_create_tables.sql` in SSMS.
 2. Import `data/processed/sales_clean.csv` into `dbo.Sales` using **Tasks → Import Flat File** (map date, integer, and decimal types carefully).
