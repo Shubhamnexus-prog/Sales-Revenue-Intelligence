@@ -117,3 +117,5 @@ Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 python src/eda.py
 python src/statistics.py
 ```
+## live link---- 
+https://zd7gwaja4bn4q3eidgzro7.streamlit.app/
