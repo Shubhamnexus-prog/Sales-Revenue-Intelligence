@@ -1,0 +1,2601 @@
+customer_id,signup_date,loyalty_tier,acquisition_source
+C00001,2022-11-11,Bronze,Referral
+C00002,2024-02-23,Silver,Email
+C00003,2025-10-05,Platinum,Referral
+C00004,2025-07-03,Silver,Organic Search
+C00005,2024-10-09,Bronze,Social
+C00006,2025-04-23,Gold,Referral
+C00007,2024-01-19,Silver,Email
+C00008,2021-06-29,Gold,Paid Ads
+C00009,2023-07-21,Bronze,Email
+C00010,2021-08-25,Bronze,Organic Search
+C00011,2023-09-25,Bronze,Email
+C00012,2022-07-13,Bronze,Email
+C00013,2021-06-11,Bronze,Social
+C00014,2025-10-05,Gold,Referral
+C00015,2021-02-20,Bronze,Organic Search
+C00016,2022-08-07,Gold,Organic Search
+C00017,2024-01-03,Bronze,Email
+C00018,2025-01-02,Bronze,Referral
+C00019,2024-01-30,Silver,Organic Search
+C00020,2023-10-24,Platinum,Organic Search
+C00021,2022-02-17,Silver,Organic Search
+C00022,2023-08-29,Gold,Organic Search
+C00023,2024-12-07,Silver,Paid Ads
+C00024,2024-02-01,Bronze,Paid Ads
+C00025,2021-06-19,Silver,Email
+C00026,2022-08-16,Bronze,Paid Ads
+C00027,2024-08-26,Gold,Email
+C00028,2021-05-20,Gold,Referral
+C00029,2023-09-19,Silver,Social
+C00030,2024-03-26,Bronze,Referral
+C00031,2022-08-19,Bronze,Email
+C00032,2023-12-15,Bronze,Paid Ads
+C00033,2025-06-28,Bronze,Paid Ads
+C00034,2021-07-14,Platinum,Organic Search
+C00035,2024-10-08,Bronze,Email
+C00036,2025-05-03,Bronze,Email
+C00037,2025-09-13,Platinum,Email
+C00038,2024-12-19,Silver,Organic Search
+C00039,2022-06-13,Bronze,Social
+C00040,2022-10-13,Silver,Paid Ads
+C00041,2024-02-11,Gold,Referral
+C00042,2025-02-25,Bronze,Organic Search
+C00043,2024-10-04,Gold,Paid Ads
+C00044,2024-09-10,Bronze,Referral
+C00045,2023-08-15,Gold,Organic Search
+C00046,2024-01-30,Gold,Social
+C00047,2025-06-01,Bronze,Referral
+C00048,2024-07-25,Bronze,Social
+C00049,2022-08-04,Gold,Referral
+C00050,2022-01-07,Silver,Referral
+C00051,2024-03-26,Gold,Email
+C00052,2022-05-15,Gold,Social
+C00053,2024-01-05,Platinum,Organic Search
+C00054,2023-08-06,Silver,Referral
+C00055,2024-04-06,Gold,Paid Ads
+C00056,2021-07-01,Bronze,Referral
+C00057,2023-07-09,Bronze,Paid Ads
+C00058,2024-06-01,Gold,Social
+C00059,2024-11-23,Gold,Organic Search
+C00060,2024-03-07,Gold,Paid Ads
+C00061,2024-08-18,Platinum,Email
+C00062,2023-06-24,Silver,Organic Search
+C00063,2023-11-15,Gold,Paid Ads
+C00064,2025-12-05,Bronze,Organic Search
+C00065,2021-03-09,Bronze,Organic Search
+C00066,2022-12-21,Platinum,Social
+C00067,2022-09-05,Platinum,Organic Search
+C00068,2024-04-23,Silver,Organic Search
+C00069,2021-11-12,Silver,Email
+C00070,2025-02-01,Silver,Referral
+C00071,2021-04-01,Bronze,Paid Ads
+C00072,2023-02-04,Bronze,Organic Search
+C00073,2025-02-14,Bronze,Email
+C00074,2024-10-01,Gold,Paid Ads
+C00075,2022-07-16,Bronze,Paid Ads
+C00076,2024-10-23,Bronze,Organic Search
+C00077,2025-11-15,Silver,Referral
+C00078,2022-07-04,Bronze,Social
+C00079,2024-07-04,Silver,Social
+C00080,2025-05-31,Platinum,Email
+C00081,2021-05-31,Bronze,Email
+C00082,2023-01-19,Bronze,Referral
+C00083,2021-12-13,Bronze,Paid Ads
+C00084,2024-04-13,Silver,Referral
+C00085,2024-12-19,Bronze,Social
+C00086,2022-06-24,Gold,Paid Ads
+C00087,2023-07-08,Bronze,Paid Ads
+C00088,2023-12-19,Silver,Organic Search
+C00089,2021-03-18,Bronze,Referral
+C00090,2023-09-20,Bronze,Referral
+C00091,2022-12-30,Gold,Email
+C00092,2021-07-01,Bronze,Organic Search
+C00093,2024-03-08,Bronze,Social
+C00094,2021-02-11,Gold,Paid Ads
+C00095,2023-04-23,Silver,Referral
+C00096,2022-04-29,Bronze,Paid Ads
+C00097,2024-06-10,Silver,Organic Search
+C00098,2023-12-23,Gold,Organic Search
+C00099,2021-12-07,Bronze,Organic Search
+C00100,2024-03-19,Gold,Referral
+C00101,2023-01-11,Silver,Referral
+C00102,2022-04-21,Bronze,Organic Search
+C00103,2022-01-30,Bronze,Paid Ads
+C00104,2022-07-22,Gold,Paid Ads
+C00105,2023-06-29,Bronze,Referral
+C00106,2022-03-23,Bronze,Paid Ads
+C00107,2022-02-23,Silver,Paid Ads
+C00108,2023-09-09,Bronze,Organic Search
+C00109,2024-11-02,Silver,Organic Search
+C00110,2021-10-28,Bronze,Paid Ads
+C00111,2021-01-04,Silver,Organic Search
+C00112,2024-07-06,Platinum,Paid Ads
+C00113,2025-12-06,Bronze,Paid Ads
+C00114,2025-06-04,Silver,Organic Search
+C00115,2021-07-26,Bronze,Organic Search
+C00116,2024-09-12,Silver,Social
+C00117,2024-09-12,Gold,Referral
+C00118,2023-10-06,Silver,Organic Search
+C00119,2024-01-10,Gold,Paid Ads
+C00120,2024-11-25,Bronze,Referral
+C00121,2025-02-05,Gold,Social
+C00122,2022-01-05,Gold,Email
+C00123,2025-07-25,Silver,Social
+C00124,2022-03-05,Silver,Referral
+C00125,2024-01-06,Platinum,Paid Ads
+C00126,2025-11-22,Platinum,Social
+C00127,2022-05-10,Silver,Referral
+C00128,2023-11-09,Silver,Referral
+C00129,2022-06-25,Bronze,Organic Search
+C00130,2024-04-19,Platinum,Referral
+C00131,2022-12-22,Gold,Paid Ads
+C00132,2022-01-28,Bronze,Email
+C00133,2023-01-15,Bronze,Organic Search
+C00134,2023-09-05,Bronze,Social
+C00135,2025-02-16,Bronze,Organic Search
+C00136,2024-02-29,Silver,Email
+C00137,2025-07-18,Silver,Organic Search
+C00138,2021-04-28,Bronze,Referral
+C00139,2023-11-27,Silver,Paid Ads
+C00140,2025-08-31,Gold,Organic Search
+C00141,2022-06-13,Silver,Social
+C00142,2021-11-01,Gold,Organic Search
+C00143,2023-09-04,Bronze,Social
+C00144,2021-08-28,Gold,Referral
+C00145,2024-07-22,Gold,Social
+C00146,2022-03-14,Silver,Email
+C00147,2025-09-14,Silver,Referral
+C00148,2023-03-12,Silver,Organic Search
+C00149,2022-11-09,Bronze,Organic Search
+C00150,2021-05-04,Bronze,Paid Ads
+C00151,2025-06-07,Silver,Organic Search
+C00152,2024-08-28,Bronze,Paid Ads
+C00153,2024-02-26,Silver,Referral
+C00154,2025-04-26,Gold,Paid Ads
+C00155,2025-05-13,Gold,Organic Search
+C00156,2024-11-10,Silver,Referral
+C00157,2025-04-07,Gold,Organic Search
+C00158,2022-10-29,Gold,Social
+C00159,2022-06-04,Bronze,Organic Search
+C00160,2025-09-22,Gold,Paid Ads
+C00161,2023-10-24,Bronze,Referral
+C00162,2025-08-10,Gold,Paid Ads
+C00163,2021-09-12,Bronze,Social
+C00164,2023-03-05,Platinum,Organic Search
+C00165,2024-04-09,Bronze,Social
+C00166,2024-03-30,Gold,Paid Ads
+C00167,2022-01-23,Bronze,Email
+C00168,2025-11-18,Bronze,Organic Search
+C00169,2022-03-05,Bronze,Referral
+C00170,2023-02-07,Bronze,Referral
+C00171,2022-05-20,Bronze,Referral
+C00172,2022-07-16,Silver,Paid Ads
+C00173,2025-12-09,Platinum,Referral
+C00174,2021-02-09,Bronze,Paid Ads
+C00175,2023-07-27,Gold,Email
+C00176,2023-02-10,Bronze,Organic Search
+C00177,2022-09-24,Silver,Social
+C00178,2022-02-09,Silver,Organic Search
+C00179,2023-06-27,Bronze,Email
+C00180,2023-02-11,Bronze,Social
+C00181,2024-08-21,Bronze,Paid Ads
+C00182,2021-05-26,Silver,Social
+C00183,2023-07-05,Silver,Referral
+C00184,2023-03-01,Bronze,Paid Ads
+C00185,2022-11-18,Silver,Organic Search
+C00186,2021-03-24,Silver,Referral
+C00187,2022-09-24,Bronze,Social
+C00188,2025-06-07,Bronze,Social
+C00189,2023-04-10,Gold,Email
+C00190,2022-06-12,Silver,Paid Ads
+C00191,2021-09-30,Bronze,Social
+C00192,2023-05-10,Silver,Social
+C00193,2022-04-24,Bronze,Social
+C00194,2021-10-19,Platinum,Paid Ads
+C00195,2023-06-04,Silver,Paid Ads
+C00196,2024-07-27,Gold,Paid Ads
+C00197,2022-02-03,Bronze,Referral
+C00198,2022-09-16,Gold,Referral
+C00199,2024-11-13,Bronze,Referral
+C00200,2021-02-02,Silver,Paid Ads
+C00201,2021-06-30,Gold,Paid Ads
+C00202,2022-07-01,Platinum,Organic Search
+C00203,2024-11-06,Bronze,Social
+C00204,2021-05-06,Silver,Organic Search
+C00205,2024-09-18,Bronze,Referral
+C00206,2023-10-12,Gold,Organic Search
+C00207,2025-07-04,Silver,Email
+C00208,2025-11-16,Platinum,Organic Search
+C00209,2023-03-22,Bronze,Social
+C00210,2024-06-30,Silver,Social
+C00211,2022-03-30,Bronze,Referral
+C00212,2023-05-02,Gold,Email
+C00213,2024-05-11,Bronze,Referral
+C00214,2021-09-12,Bronze,Organic Search
+C00215,2025-06-12,Platinum,Referral
+C00216,2022-07-07,Bronze,Social
+C00217,2021-01-09,Platinum,Organic Search
+C00218,2023-04-09,Silver,Social
+C00219,2022-12-21,Bronze,Email
+C00220,2023-08-17,Bronze,Social
+C00221,2021-01-30,Bronze,Social
+C00222,2022-10-31,Gold,Social
+C00223,2021-08-16,Bronze,Organic Search
+C00224,2022-01-27,Bronze,Paid Ads
+C00225,2024-03-30,Bronze,Referral
+C00226,2025-01-11,Bronze,Referral
+C00227,2024-06-02,Gold,Paid Ads
+C00228,2023-03-22,Bronze,Organic Search
+C00229,2024-08-23,Silver,Social
+C00230,2022-02-13,Silver,Social
+C00231,2025-06-13,Bronze,Referral
+C00232,2024-11-17,Silver,Email
+C00233,2021-02-09,Silver,Email
+C00234,2024-10-14,Bronze,Referral
+C00235,2024-07-05,Bronze,Social
+C00236,2021-06-05,Bronze,Social
+C00237,2022-04-10,Bronze,Paid Ads
+C00238,2025-06-29,Bronze,Organic Search
+C00239,2024-10-30,Silver,Paid Ads
+C00240,2024-09-09,Bronze,Social
+C00241,2024-12-14,Bronze,Email
+C00242,2023-08-28,Bronze,Paid Ads
+C00243,2022-03-24,Silver,Paid Ads
+C00244,2024-02-25,Bronze,Organic Search
+C00245,2024-11-01,Bronze,Email
+C00246,2023-09-07,Silver,Referral
+C00247,2021-03-24,Bronze,Email
+C00248,2025-03-15,Silver,Social
+C00249,2025-09-27,Bronze,Social
+C00250,2021-12-24,Bronze,Paid Ads
+C00251,2025-01-03,Bronze,Paid Ads
+C00252,2025-11-06,Bronze,Social
+C00253,2023-07-31,Silver,Email
+C00254,2021-11-23,Bronze,Email
+C00255,2024-05-29,Gold,Referral
+C00256,2024-10-14,Bronze,Social
+C00257,2024-10-19,Bronze,Paid Ads
+C00258,2021-11-27,Bronze,Paid Ads
+C00259,2023-08-29,Gold,Email
+C00260,2022-05-26,Silver,Social
+C00261,2021-03-31,Gold,Email
+C00262,2022-02-21,Silver,Organic Search
+C00263,2024-09-12,Gold,Paid Ads
+C00264,2021-07-15,Platinum,Referral
+C00265,2025-11-08,Bronze,Social
+C00266,2021-07-13,Bronze,Email
+C00267,2021-01-08,Bronze,Referral
+C00268,2023-08-21,Silver,Social
+C00269,2022-12-08,Bronze,Referral
+C00270,2022-08-23,Gold,Referral
+C00271,2022-07-03,Gold,Email
+C00272,2024-08-28,Bronze,Organic Search
+C00273,2023-02-20,Silver,Social
+C00274,2025-04-15,Silver,Email
+C00275,2023-11-30,Gold,Referral
+C00276,2024-09-13,Silver,Email
+C00277,2024-12-18,Bronze,Paid Ads
+C00278,2025-07-15,Silver,Email
+C00279,2023-02-07,Silver,Social
+C00280,2024-02-02,Bronze,Paid Ads
+C00281,2023-04-02,Bronze,Paid Ads
+C00282,2021-02-16,Silver,Organic Search
+C00283,2023-08-13,Silver,Paid Ads
+C00284,2024-01-14,Gold,Email
+C00285,2025-10-31,Bronze,Organic Search
+C00286,2023-07-10,Gold,Social
+C00287,2024-05-04,Bronze,Referral
+C00288,2021-11-29,Silver,Referral
+C00289,2023-04-25,Bronze,Referral
+C00290,2025-12-04,Bronze,Social
+C00291,2025-11-12,Silver,Organic Search
+C00292,2023-10-31,Silver,Organic Search
+C00293,2025-11-21,Bronze,Paid Ads
+C00294,2021-01-10,Bronze,Email
+C00295,2021-10-03,Silver,Email
+C00296,2022-06-15,Bronze,Social
+C00297,2025-04-10,Bronze,Referral
+C00298,2025-12-23,Silver,Referral
+C00299,2025-08-08,Bronze,Email
+C00300,2021-03-05,Bronze,Social
+C00301,2025-04-28,Bronze,Social
+C00302,2025-03-05,Silver,Referral
+C00303,2025-05-03,Gold,Paid Ads
+C00304,2023-07-23,Bronze,Paid Ads
+C00305,2025-08-23,Gold,Paid Ads
+C00306,2025-05-16,Silver,Email
+C00307,2022-01-01,Gold,Paid Ads
+C00308,2023-10-09,Gold,Referral
+C00309,2022-11-17,Bronze,Email
+C00310,2021-03-31,Bronze,Referral
+C00311,2024-08-29,Gold,Referral
+C00312,2024-05-03,Bronze,Social
+C00313,2022-01-05,Silver,Paid Ads
+C00314,2021-11-04,Bronze,Email
+C00315,2022-05-21,Silver,Referral
+C00316,2025-06-19,Bronze,Email
+C00317,2022-02-01,Platinum,Paid Ads
+C00318,2025-03-16,Gold,Email
+C00319,2023-08-03,Bronze,Organic Search
+C00320,2023-06-01,Silver,Organic Search
+C00321,2024-07-09,Bronze,Paid Ads
+C00322,2023-05-22,Bronze,Referral
+C00323,2025-11-14,Gold,Organic Search
+C00324,2023-03-16,Bronze,Social
+C00325,2021-08-19,Bronze,Paid Ads
+C00326,2024-01-03,Gold,Organic Search
+C00327,2021-01-03,Bronze,Paid Ads
+C00328,2022-11-15,Gold,Social
+C00329,2022-11-14,Gold,Social
+C00330,2022-08-27,Silver,Organic Search
+C00331,2021-01-30,Bronze,Social
+C00332,2024-08-17,Silver,Organic Search
+C00333,2022-01-16,Bronze,Organic Search
+C00334,2021-11-29,Bronze,Email
+C00335,2022-05-26,Gold,Referral
+C00336,2021-07-28,Platinum,Email
+C00337,2022-11-24,Bronze,Paid Ads
+C00338,2022-10-08,Bronze,Paid Ads
+C00339,2021-07-17,Bronze,Paid Ads
+C00340,2025-09-06,Bronze,Referral
+C00341,2021-12-24,Bronze,Paid Ads
+C00342,2022-05-02,Bronze,Organic Search
+C00343,2024-12-08,Platinum,Social
+C00344,2023-12-20,Gold,Referral
+C00345,2025-07-24,Bronze,Email
+C00346,2023-01-24,Bronze,Organic Search
+C00347,2024-01-22,Silver,Social
+C00348,2023-08-14,Bronze,Paid Ads
+C00349,2021-08-12,Silver,Paid Ads
+C00350,2023-11-22,Bronze,Organic Search
+C00351,2023-04-26,Silver,Paid Ads
+C00352,2025-07-24,Bronze,Organic Search
+C00353,2024-01-02,Silver,Email
+C00354,2022-05-06,Bronze,Paid Ads
+C00355,2025-12-19,Gold,Paid Ads
+C00356,2023-12-23,Silver,Paid Ads
+C00357,2025-05-23,Bronze,Paid Ads
+C00358,2023-02-22,Bronze,Organic Search
+C00359,2025-10-23,Bronze,Social
+C00360,2021-02-06,Bronze,Referral
+C00361,2024-12-25,Silver,Social
+C00362,2022-09-02,Gold,Paid Ads
+C00363,2022-07-31,Platinum,Organic Search
+C00364,2024-03-05,Bronze,Referral
+C00365,2021-05-09,Silver,Paid Ads
+C00366,2023-01-04,Bronze,Social
+C00367,2023-09-02,Bronze,Referral
+C00368,2023-04-05,Bronze,Organic Search
+C00369,2024-01-17,Silver,Email
+C00370,2021-07-21,Silver,Email
+C00371,2024-11-28,Gold,Organic Search
+C00372,2025-02-04,Silver,Referral
+C00373,2022-07-07,Bronze,Paid Ads
+C00374,2021-03-09,Bronze,Social
+C00375,2025-01-24,Silver,Organic Search
+C00376,2025-04-23,Bronze,Social
+C00377,2025-02-11,Bronze,Email
+C00378,2021-06-02,Bronze,Paid Ads
+C00379,2025-01-01,Bronze,Email
+C00380,2024-11-07,Bronze,Social
+C00381,2021-08-06,Bronze,Referral
+C00382,2025-03-31,Silver,Paid Ads
+C00383,2024-10-19,Bronze,Referral
+C00384,2022-03-21,Silver,Email
+C00385,2025-09-12,Bronze,Paid Ads
+C00386,2025-06-28,Gold,Referral
+C00387,2025-11-29,Silver,Referral
+C00388,2022-08-05,Silver,Email
+C00389,2022-05-05,Bronze,Referral
+C00390,2025-05-10,Silver,Email
+C00391,2023-05-03,Bronze,Email
+C00392,2025-05-31,Silver,Email
+C00393,2021-10-03,Platinum,Paid Ads
+C00394,2025-02-12,Platinum,Referral
+C00395,2022-05-12,Bronze,Referral
+C00396,2023-11-02,Silver,Paid Ads
+C00397,2024-12-30,Silver,Referral
+C00398,2024-11-09,Silver,Referral
+C00399,2024-06-05,Bronze,Email
+C00400,2025-12-30,Silver,Email
+C00401,2021-09-19,Silver,Social
+C00402,2025-06-10,Silver,Email
+C00403,2025-09-16,Silver,Referral
+C00404,2025-12-23,Bronze,Email
+C00405,2024-04-08,Silver,Email
+C00406,2023-07-16,Platinum,Email
+C00407,2023-11-24,Platinum,Paid Ads
+C00408,2023-09-26,Bronze,Social
+C00409,2021-11-25,Bronze,Email
+C00410,2023-01-06,Bronze,Organic Search
+C00411,2022-01-22,Bronze,Organic Search
+C00412,2025-08-18,Silver,Email
+C00413,2021-01-10,Bronze,Paid Ads
+C00414,2024-11-10,Bronze,Email
+C00415,2024-03-06,Silver,Referral
+C00416,2022-08-03,Silver,Paid Ads
+C00417,2025-11-16,Bronze,Paid Ads
+C00418,2021-05-21,Bronze,Organic Search
+C00419,2022-09-26,Silver,Organic Search
+C00420,2021-10-20,Silver,Social
+C00421,2023-04-12,Gold,Email
+C00422,2021-03-29,Gold,Referral
+C00423,2021-08-18,Silver,Referral
+C00424,2021-07-07,Silver,Paid Ads
+C00425,2021-05-19,Bronze,Social
+C00426,2025-10-25,Platinum,Paid Ads
+C00427,2022-09-10,Silver,Organic Search
+C00428,2025-07-06,Bronze,Paid Ads
+C00429,2021-02-20,Silver,Organic Search
+C00430,2021-09-13,Bronze,Social
+C00431,2021-04-27,Bronze,Referral
+C00432,2022-04-03,Platinum,Organic Search
+C00433,2025-01-25,Bronze,Referral
+C00434,2023-03-06,Gold,Social
+C00435,2021-11-10,Bronze,Social
+C00436,2023-07-29,Gold,Paid Ads
+C00437,2024-10-01,Bronze,Referral
+C00438,2025-05-06,Silver,Social
+C00439,2024-03-02,Gold,Organic Search
+C00440,2022-09-09,Silver,Paid Ads
+C00441,2021-10-13,Silver,Referral
+C00442,2021-11-24,Silver,Organic Search
+C00443,2025-05-11,Gold,Organic Search
+C00444,2022-06-03,Gold,Email
+C00445,2023-04-25,Bronze,Paid Ads
+C00446,2024-07-20,Gold,Social
+C00447,2023-03-07,Bronze,Paid Ads
+C00448,2021-01-05,Bronze,Email
+C00449,2021-07-22,Gold,Email
+C00450,2025-07-16,Gold,Email
+C00451,2022-08-09,Gold,Referral
+C00452,2021-04-20,Bronze,Paid Ads
+C00453,2024-11-12,Silver,Email
+C00454,2025-07-06,Silver,Email
+C00455,2025-05-28,Gold,Paid Ads
+C00456,2021-07-30,Bronze,Organic Search
+C00457,2023-01-19,Gold,Email
+C00458,2025-10-12,Silver,Social
+C00459,2025-03-25,Bronze,Email
+C00460,2025-06-23,Silver,Organic Search
+C00461,2025-01-22,Silver,Referral
+C00462,2025-08-03,Bronze,Email
+C00463,2021-11-03,Silver,Organic Search
+C00464,2021-08-05,Bronze,Referral
+C00465,2022-02-26,Silver,Social
+C00466,2022-04-21,Silver,Social
+C00467,2024-09-10,Platinum,Referral
+C00468,2023-07-27,Bronze,Email
+C00469,2021-01-25,Bronze,Paid Ads
+C00470,2025-08-22,Bronze,Referral
+C00471,2023-09-21,Bronze,Referral
+C00472,2025-06-09,Bronze,Paid Ads
+C00473,2022-07-05,Bronze,Email
+C00474,2023-12-16,Silver,Referral
+C00475,2022-02-12,Silver,Email
+C00476,2021-12-13,Gold,Email
+C00477,2023-05-17,Silver,Organic Search
+C00478,2023-05-16,Platinum,Referral
+C00479,2025-04-05,Bronze,Social
+C00480,2021-02-05,Gold,Social
+C00481,2023-07-28,Silver,Social
+C00482,2024-10-15,Bronze,Organic Search
+C00483,2025-10-11,Silver,Social
+C00484,2023-12-04,Silver,Organic Search
+C00485,2025-08-18,Bronze,Email
+C00486,2021-10-16,Silver,Email
+C00487,2022-01-15,Gold,Referral
+C00488,2025-10-28,Bronze,Paid Ads
+C00489,2023-04-03,Silver,Organic Search
+C00490,2023-08-03,Silver,Organic Search
+C00491,2023-01-19,Platinum,Email
+C00492,2021-09-18,Gold,Organic Search
+C00493,2021-07-12,Gold,Paid Ads
+C00494,2025-03-03,Gold,Social
+C00495,2021-12-07,Bronze,Email
+C00496,2023-04-27,Bronze,Paid Ads
+C00497,2023-09-06,Gold,Social
+C00498,2025-01-24,Bronze,Referral
+C00499,2024-05-15,Silver,Email
+C00500,2024-01-11,Silver,Paid Ads
+C00501,2023-10-31,Bronze,Email
+C00502,2021-01-02,Bronze,Paid Ads
+C00503,2023-02-02,Bronze,Social
+C00504,2022-10-06,Bronze,Email
+C00505,2025-01-23,Silver,Social
+C00506,2024-06-09,Silver,Social
+C00507,2025-03-27,Bronze,Organic Search
+C00508,2023-07-24,Bronze,Social
+C00509,2024-05-14,Bronze,Paid Ads
+C00510,2021-09-06,Gold,Paid Ads
+C00511,2022-01-16,Bronze,Paid Ads
+C00512,2025-04-18,Silver,Paid Ads
+C00513,2022-09-17,Bronze,Social
+C00514,2022-01-31,Platinum,Social
+C00515,2024-07-17,Bronze,Social
+C00516,2022-04-23,Platinum,Referral
+C00517,2021-09-25,Bronze,Organic Search
+C00518,2025-12-22,Gold,Organic Search
+C00519,2021-02-27,Bronze,Paid Ads
+C00520,2023-12-31,Bronze,Email
+C00521,2024-07-15,Silver,Organic Search
+C00522,2025-11-13,Platinum,Referral
+C00523,2025-07-06,Silver,Social
+C00524,2021-05-05,Gold,Social
+C00525,2021-09-22,Bronze,Paid Ads
+C00526,2021-11-20,Silver,Social
+C00527,2021-05-24,Bronze,Email
+C00528,2021-06-22,Silver,Organic Search
+C00529,2023-09-18,Silver,Organic Search
+C00530,2024-12-21,Platinum,Social
+C00531,2025-09-03,Bronze,Social
+C00532,2021-12-14,Bronze,Organic Search
+C00533,2025-04-08,Bronze,Organic Search
+C00534,2021-04-23,Bronze,Social
+C00535,2021-03-17,Bronze,Organic Search
+C00536,2025-08-25,Gold,Referral
+C00537,2021-07-04,Bronze,Referral
+C00538,2022-05-07,Bronze,Paid Ads
+C00539,2024-01-15,Silver,Social
+C00540,2023-09-17,Bronze,Organic Search
+C00541,2022-11-29,Bronze,Referral
+C00542,2021-05-24,Bronze,Email
+C00543,2021-08-20,Silver,Referral
+C00544,2025-07-02,Gold,Social
+C00545,2022-11-30,Bronze,Referral
+C00546,2022-07-25,Silver,Email
+C00547,2021-09-07,Bronze,Paid Ads
+C00548,2022-02-08,Bronze,Email
+C00549,2021-07-19,Bronze,Paid Ads
+C00550,2025-09-27,Silver,Email
+C00551,2024-12-12,Bronze,Email
+C00552,2024-08-04,Bronze,Email
+C00553,2022-09-08,Gold,Referral
+C00554,2024-08-13,Bronze,Organic Search
+C00555,2021-08-15,Bronze,Social
+C00556,2025-12-21,Gold,Social
+C00557,2023-11-26,Gold,Paid Ads
+C00558,2023-10-13,Silver,Organic Search
+C00559,2024-09-14,Bronze,Organic Search
+C00560,2021-10-12,Bronze,Social
+C00561,2022-03-07,Silver,Paid Ads
+C00562,2023-05-15,Bronze,Referral
+C00563,2023-10-20,Silver,Paid Ads
+C00564,2021-10-20,Silver,Social
+C00565,2021-01-02,Bronze,Referral
+C00566,2024-01-30,Gold,Organic Search
+C00567,2022-12-15,Silver,Email
+C00568,2023-06-03,Silver,Social
+C00569,2025-04-21,Bronze,Referral
+C00570,2022-01-08,Bronze,Email
+C00571,2025-02-15,Silver,Paid Ads
+C00572,2024-07-23,Bronze,Organic Search
+C00573,2024-03-23,Gold,Referral
+C00574,2024-12-15,Bronze,Organic Search
+C00575,2025-09-21,Gold,Email
+C00576,2021-07-29,Bronze,Social
+C00577,2023-06-21,Bronze,Email
+C00578,2024-05-12,Silver,Email
+C00579,2022-11-28,Bronze,Email
+C00580,2022-04-09,Silver,Organic Search
+C00581,2022-09-01,Bronze,Social
+C00582,2022-09-27,Gold,Referral
+C00583,2023-12-01,Bronze,Paid Ads
+C00584,2022-06-02,Bronze,Social
+C00585,2021-01-29,Silver,Organic Search
+C00586,2024-02-06,Silver,Referral
+C00587,2023-07-16,Bronze,Paid Ads
+C00588,2024-09-26,Bronze,Email
+C00589,2022-06-22,Gold,Social
+C00590,2023-01-17,Silver,Paid Ads
+C00591,2022-04-22,Silver,Organic Search
+C00592,2023-09-01,Gold,Social
+C00593,2023-09-22,Silver,Organic Search
+C00594,2022-09-21,Silver,Organic Search
+C00595,2021-07-22,Bronze,Email
+C00596,2024-05-13,Bronze,Organic Search
+C00597,2022-10-20,Bronze,Email
+C00598,2024-08-27,Bronze,Social
+C00599,2023-12-23,Bronze,Email
+C00600,2021-12-16,Silver,Paid Ads
+C00601,2024-05-16,Bronze,Paid Ads
+C00602,2024-06-27,Bronze,Organic Search
+C00603,2022-09-16,Gold,Email
+C00604,2023-08-13,Bronze,Referral
+C00605,2022-12-13,Gold,Social
+C00606,2021-02-07,Bronze,Paid Ads
+C00607,2025-04-23,Bronze,Referral
+C00608,2025-03-10,Bronze,Email
+C00609,2024-01-31,Bronze,Organic Search
+C00610,2023-12-21,Silver,Referral
+C00611,2025-03-20,Bronze,Email
+C00612,2022-01-12,Gold,Organic Search
+C00613,2023-02-09,Bronze,Email
+C00614,2021-02-09,Platinum,Social
+C00615,2022-08-06,Silver,Paid Ads
+C00616,2024-08-08,Silver,Email
+C00617,2024-09-19,Bronze,Paid Ads
+C00618,2023-08-15,Bronze,Email
+C00619,2024-09-27,Silver,Social
+C00620,2025-02-21,Gold,Social
+C00621,2025-10-10,Silver,Paid Ads
+C00622,2024-10-13,Gold,Organic Search
+C00623,2022-12-10,Gold,Organic Search
+C00624,2021-07-02,Silver,Social
+C00625,2024-08-31,Bronze,Paid Ads
+C00626,2022-10-12,Bronze,Social
+C00627,2024-09-17,Gold,Referral
+C00628,2023-12-20,Gold,Referral
+C00629,2022-03-22,Bronze,Referral
+C00630,2022-12-27,Bronze,Paid Ads
+C00631,2022-04-30,Gold,Referral
+C00632,2022-05-29,Bronze,Email
+C00633,2021-02-01,Bronze,Email
+C00634,2021-10-12,Silver,Organic Search
+C00635,2022-01-02,Bronze,Social
+C00636,2021-11-08,Bronze,Referral
+C00637,2025-12-13,Silver,Email
+C00638,2025-01-23,Bronze,Social
+C00639,2024-10-29,Platinum,Paid Ads
+C00640,2025-12-26,Bronze,Referral
+C00641,2021-02-10,Platinum,Paid Ads
+C00642,2025-08-10,Bronze,Paid Ads
+C00643,2024-01-28,Silver,Social
+C00644,2023-02-21,Bronze,Social
+C00645,2021-09-26,Gold,Referral
+C00646,2023-11-03,Bronze,Email
+C00647,2023-06-13,Bronze,Paid Ads
+C00648,2022-12-16,Gold,Referral
+C00649,2022-09-27,Gold,Organic Search
+C00650,2021-11-05,Silver,Organic Search
+C00651,2025-10-27,Bronze,Paid Ads
+C00652,2023-09-29,Bronze,Social
+C00653,2023-09-09,Gold,Social
+C00654,2022-01-03,Silver,Organic Search
+C00655,2024-04-08,Bronze,Social
+C00656,2025-09-05,Silver,Social
+C00657,2024-09-04,Gold,Email
+C00658,2025-02-03,Bronze,Email
+C00659,2025-08-23,Silver,Email
+C00660,2024-02-07,Gold,Paid Ads
+C00661,2024-02-06,Silver,Referral
+C00662,2022-01-16,Silver,Paid Ads
+C00663,2023-05-24,Bronze,Social
+C00664,2025-11-14,Silver,Social
+C00665,2025-11-29,Silver,Referral
+C00666,2021-08-15,Silver,Referral
+C00667,2022-02-06,Bronze,Social
+C00668,2025-08-18,Silver,Organic Search
+C00669,2025-12-03,Silver,Referral
+C00670,2023-10-10,Gold,Organic Search
+C00671,2025-06-30,Gold,Social
+C00672,2022-04-05,Bronze,Social
+C00673,2022-05-02,Silver,Referral
+C00674,2023-12-04,Bronze,Email
+C00675,2021-12-30,Silver,Organic Search
+C00676,2024-04-11,Bronze,Social
+C00677,2024-12-01,Bronze,Referral
+C00678,2025-10-27,Silver,Paid Ads
+C00679,2022-07-12,Gold,Email
+C00680,2022-08-01,Silver,Social
+C00681,2023-02-07,Bronze,Paid Ads
+C00682,2023-04-28,Bronze,Paid Ads
+C00683,2021-05-31,Bronze,Referral
+C00684,2023-05-16,Bronze,Social
+C00685,2025-12-24,Gold,Paid Ads
+C00686,2022-04-05,Bronze,Email
+C00687,2024-09-05,Silver,Paid Ads
+C00688,2025-10-15,Platinum,Paid Ads
+C00689,2023-12-08,Bronze,Email
+C00690,2022-11-26,Silver,Paid Ads
+C00691,2023-07-17,Gold,Social
+C00692,2022-06-18,Bronze,Organic Search
+C00693,2023-05-01,Bronze,Organic Search
+C00694,2025-07-08,Silver,Social
+C00695,2023-06-28,Bronze,Email
+C00696,2024-06-07,Bronze,Referral
+C00697,2022-06-08,Silver,Referral
+C00698,2025-04-16,Bronze,Referral
+C00699,2024-04-15,Bronze,Organic Search
+C00700,2024-05-07,Platinum,Referral
+C00701,2025-03-16,Bronze,Organic Search
+C00702,2025-08-22,Silver,Referral
+C00703,2022-02-16,Bronze,Paid Ads
+C00704,2023-05-17,Bronze,Email
+C00705,2022-04-14,Silver,Referral
+C00706,2024-06-18,Silver,Referral
+C00707,2022-08-18,Silver,Email
+C00708,2025-01-22,Bronze,Paid Ads
+C00709,2025-08-13,Bronze,Referral
+C00710,2022-08-28,Gold,Organic Search
+C00711,2024-05-08,Bronze,Organic Search
+C00712,2022-09-20,Silver,Paid Ads
+C00713,2023-05-12,Bronze,Email
+C00714,2021-08-08,Gold,Paid Ads
+C00715,2023-02-03,Gold,Social
+C00716,2021-06-14,Gold,Email
+C00717,2021-08-23,Bronze,Referral
+C00718,2024-08-14,Silver,Paid Ads
+C00719,2024-09-13,Bronze,Email
+C00720,2025-12-28,Silver,Paid Ads
+C00721,2024-09-30,Silver,Paid Ads
+C00722,2022-09-18,Bronze,Referral
+C00723,2022-05-28,Silver,Email
+C00724,2023-02-26,Platinum,Referral
+C00725,2025-08-07,Bronze,Email
+C00726,2024-04-15,Bronze,Referral
+C00727,2023-11-09,Bronze,Referral
+C00728,2023-07-12,Gold,Referral
+C00729,2025-03-01,Gold,Email
+C00730,2024-10-17,Gold,Organic Search
+C00731,2025-07-08,Silver,Email
+C00732,2025-07-18,Bronze,Email
+C00733,2024-09-21,Bronze,Referral
+C00734,2022-08-31,Bronze,Paid Ads
+C00735,2025-07-20,Bronze,Social
+C00736,2025-01-18,Bronze,Social
+C00737,2023-02-16,Gold,Organic Search
+C00738,2023-04-05,Silver,Referral
+C00739,2025-03-14,Silver,Social
+C00740,2025-07-16,Platinum,Organic Search
+C00741,2024-12-03,Silver,Email
+C00742,2021-11-10,Gold,Referral
+C00743,2024-12-27,Bronze,Organic Search
+C00744,2024-10-06,Bronze,Email
+C00745,2021-06-17,Bronze,Paid Ads
+C00746,2022-03-15,Silver,Paid Ads
+C00747,2024-01-10,Bronze,Paid Ads
+C00748,2021-12-22,Gold,Referral
+C00749,2021-03-24,Bronze,Social
+C00750,2022-08-08,Bronze,Paid Ads
+C00751,2022-09-18,Bronze,Referral
+C00752,2024-04-25,Bronze,Email
+C00753,2021-11-03,Silver,Organic Search
+C00754,2023-04-04,Silver,Social
+C00755,2022-11-19,Bronze,Social
+C00756,2022-09-23,Bronze,Social
+C00757,2024-01-20,Bronze,Email
+C00758,2021-11-18,Bronze,Social
+C00759,2022-08-08,Platinum,Organic Search
+C00760,2025-05-05,Bronze,Social
+C00761,2023-03-01,Bronze,Email
+C00762,2025-08-13,Bronze,Paid Ads
+C00763,2022-08-17,Silver,Paid Ads
+C00764,2025-02-14,Bronze,Social
+C00765,2021-07-20,Silver,Email
+C00766,2023-10-15,Bronze,Organic Search
+C00767,2025-05-11,Gold,Email
+C00768,2023-03-05,Silver,Social
+C00769,2023-11-14,Bronze,Email
+C00770,2024-03-11,Silver,Organic Search
+C00771,2021-02-20,Gold,Social
+C00772,2024-10-03,Gold,Referral
+C00773,2024-12-08,Platinum,Email
+C00774,2023-08-28,Silver,Referral
+C00775,2024-07-07,Bronze,Organic Search
+C00776,2022-11-06,Bronze,Organic Search
+C00777,2023-02-01,Silver,Paid Ads
+C00778,2022-04-05,Silver,Email
+C00779,2023-05-21,Silver,Organic Search
+C00780,2023-03-28,Bronze,Organic Search
+C00781,2023-10-16,Silver,Email
+C00782,2024-12-21,Bronze,Social
+C00783,2021-03-31,Bronze,Email
+C00784,2025-05-03,Bronze,Email
+C00785,2022-02-01,Silver,Paid Ads
+C00786,2023-09-30,Bronze,Email
+C00787,2021-04-28,Bronze,Organic Search
+C00788,2024-10-25,Silver,Email
+C00789,2023-07-04,Gold,Referral
+C00790,2025-04-23,Bronze,Social
+C00791,2021-07-25,Silver,Social
+C00792,2025-08-27,Silver,Referral
+C00793,2021-07-16,Silver,Referral
+C00794,2024-10-03,Silver,Paid Ads
+C00795,2023-07-30,Gold,Social
+C00796,2024-04-20,Bronze,Referral
+C00797,2022-08-02,Platinum,Social
+C00798,2024-07-25,Bronze,Paid Ads
+C00799,2021-05-01,Platinum,Social
+C00800,2022-07-16,Bronze,Paid Ads
+C00801,2023-12-23,Bronze,Paid Ads
+C00802,2024-04-22,Silver,Social
+C00803,2024-11-12,Gold,Paid Ads
+C00804,2025-03-03,Gold,Referral
+C00805,2024-12-22,Gold,Email
+C00806,2024-06-07,Bronze,Email
+C00807,2021-12-20,Gold,Email
+C00808,2024-06-07,Gold,Email
+C00809,2021-06-01,Bronze,Email
+C00810,2021-02-04,Bronze,Organic Search
+C00811,2021-09-12,Bronze,Email
+C00812,2023-12-28,Gold,Referral
+C00813,2024-10-31,Silver,Referral
+C00814,2025-06-06,Bronze,Paid Ads
+C00815,2023-02-11,Bronze,Referral
+C00816,2025-06-22,Bronze,Email
+C00817,2023-03-17,Bronze,Paid Ads
+C00818,2022-09-24,Gold,Social
+C00819,2024-08-26,Silver,Referral
+C00820,2021-11-14,Bronze,Social
+C00821,2023-11-04,Bronze,Paid Ads
+C00822,2025-06-16,Bronze,Social
+C00823,2021-12-01,Silver,Organic Search
+C00824,2025-01-14,Bronze,Email
+C00825,2025-05-14,Bronze,Paid Ads
+C00826,2021-07-12,Silver,Email
+C00827,2022-07-22,Silver,Referral
+C00828,2021-05-10,Bronze,Email
+C00829,2022-02-06,Silver,Paid Ads
+C00830,2021-06-09,Silver,Organic Search
+C00831,2025-02-15,Silver,Paid Ads
+C00832,2022-01-09,Silver,Social
+C00833,2024-11-10,Bronze,Paid Ads
+C00834,2024-08-26,Bronze,Email
+C00835,2022-06-29,Silver,Paid Ads
+C00836,2021-05-06,Silver,Email
+C00837,2024-06-01,Bronze,Referral
+C00838,2023-03-29,Bronze,Referral
+C00839,2024-01-16,Bronze,Paid Ads
+C00840,2022-10-07,Gold,Email
+C00841,2021-03-27,Gold,Paid Ads
+C00842,2023-11-22,Bronze,Email
+C00843,2023-01-23,Bronze,Social
+C00844,2022-09-04,Bronze,Organic Search
+C00845,2023-02-27,Bronze,Email
+C00846,2025-04-11,Silver,Social
+C00847,2023-09-01,Platinum,Email
+C00848,2024-09-13,Gold,Social
+C00849,2024-04-15,Gold,Email
+C00850,2024-05-16,Bronze,Paid Ads
+C00851,2021-10-27,Silver,Email
+C00852,2023-03-01,Silver,Referral
+C00853,2023-06-19,Platinum,Organic Search
+C00854,2023-05-11,Gold,Organic Search
+C00855,2021-07-14,Platinum,Organic Search
+C00856,2021-03-11,Bronze,Referral
+C00857,2023-11-20,Gold,Referral
+C00858,2024-10-11,Bronze,Email
+C00859,2023-07-08,Silver,Organic Search
+C00860,2022-12-01,Bronze,Paid Ads
+C00861,2022-05-23,Silver,Organic Search
+C00862,2021-09-13,Gold,Email
+C00863,2023-05-14,Bronze,Social
+C00864,2024-03-17,Silver,Organic Search
+C00865,2024-09-22,Gold,Social
+C00866,2023-10-19,Bronze,Referral
+C00867,2022-09-07,Silver,Email
+C00868,2022-08-11,Bronze,Email
+C00869,2022-08-21,Bronze,Organic Search
+C00870,2024-09-22,Silver,Referral
+C00871,2024-03-20,Platinum,Organic Search
+C00872,2024-11-04,Bronze,Paid Ads
+C00873,2022-03-11,Bronze,Email
+C00874,2022-01-31,Silver,Organic Search
+C00875,2023-11-24,Gold,Social
+C00876,2025-10-30,Gold,Organic Search
+C00877,2021-03-15,Platinum,Email
+C00878,2022-07-19,Gold,Organic Search
+C00879,2024-08-29,Bronze,Email
+C00880,2024-11-08,Bronze,Referral
+C00881,2025-10-16,Gold,Organic Search
+C00882,2024-02-13,Bronze,Organic Search
+C00883,2022-05-12,Silver,Email
+C00884,2021-11-23,Silver,Social
+C00885,2023-07-04,Bronze,Social
+C00886,2025-11-21,Bronze,Email
+C00887,2021-06-10,Gold,Paid Ads
+C00888,2024-07-10,Bronze,Email
+C00889,2021-08-07,Bronze,Email
+C00890,2024-05-07,Bronze,Organic Search
+C00891,2023-03-28,Bronze,Organic Search
+C00892,2024-08-26,Bronze,Email
+C00893,2021-10-23,Bronze,Referral
+C00894,2024-07-14,Silver,Email
+C00895,2025-02-28,Bronze,Social
+C00896,2024-08-16,Gold,Email
+C00897,2025-12-22,Silver,Paid Ads
+C00898,2021-03-31,Bronze,Referral
+C00899,2024-08-10,Platinum,Social
+C00900,2024-09-25,Gold,Social
+C00901,2024-08-25,Bronze,Paid Ads
+C00902,2024-02-13,Bronze,Organic Search
+C00903,2025-03-19,Platinum,Organic Search
+C00904,2021-08-13,Bronze,Referral
+C00905,2022-08-06,Gold,Organic Search
+C00906,2025-05-15,Bronze,Organic Search
+C00907,2025-09-30,Gold,Paid Ads
+C00908,2022-07-25,Silver,Referral
+C00909,2021-06-29,Bronze,Email
+C00910,2021-01-11,Bronze,Organic Search
+C00911,2023-12-23,Bronze,Organic Search
+C00912,2025-01-22,Bronze,Email
+C00913,2023-04-19,Bronze,Paid Ads
+C00914,2022-04-06,Silver,Social
+C00915,2022-08-22,Gold,Social
+C00916,2023-06-25,Bronze,Referral
+C00917,2025-03-12,Bronze,Paid Ads
+C00918,2024-03-18,Bronze,Email
+C00919,2021-10-09,Silver,Social
+C00920,2022-03-18,Bronze,Social
+C00921,2021-03-03,Silver,Paid Ads
+C00922,2024-03-06,Platinum,Paid Ads
+C00923,2023-12-25,Bronze,Paid Ads
+C00924,2024-05-12,Bronze,Referral
+C00925,2025-07-21,Bronze,Social
+C00926,2021-10-09,Bronze,Email
+C00927,2024-10-26,Silver,Paid Ads
+C00928,2021-08-11,Bronze,Organic Search
+C00929,2024-12-26,Silver,Referral
+C00930,2025-08-22,Gold,Email
+C00931,2023-11-28,Bronze,Referral
+C00932,2024-09-02,Silver,Referral
+C00933,2023-12-11,Silver,Social
+C00934,2025-07-20,Bronze,Organic Search
+C00935,2024-10-07,Bronze,Social
+C00936,2021-07-08,Silver,Email
+C00937,2025-05-29,Bronze,Paid Ads
+C00938,2022-06-06,Gold,Organic Search
+C00939,2021-07-13,Silver,Paid Ads
+C00940,2024-05-22,Bronze,Referral
+C00941,2021-12-12,Bronze,Referral
+C00942,2021-08-14,Bronze,Referral
+C00943,2024-05-16,Bronze,Organic Search
+C00944,2021-04-24,Bronze,Email
+C00945,2025-12-16,Platinum,Social
+C00946,2024-09-07,Bronze,Social
+C00947,2025-04-22,Silver,Organic Search
+C00948,2023-10-21,Silver,Organic Search
+C00949,2025-01-15,Bronze,Organic Search
+C00950,2024-01-13,Silver,Social
+C00951,2022-07-26,Gold,Email
+C00952,2023-05-16,Bronze,Social
+C00953,2023-06-30,Bronze,Social
+C00954,2025-03-28,Bronze,Email
+C00955,2023-05-19,Silver,Paid Ads
+C00956,2025-02-20,Silver,Referral
+C00957,2024-02-14,Bronze,Social
+C00958,2022-05-09,Gold,Paid Ads
+C00959,2023-03-04,Bronze,Social
+C00960,2022-08-26,Silver,Paid Ads
+C00961,2023-12-17,Bronze,Paid Ads
+C00962,2025-01-15,Bronze,Organic Search
+C00963,2025-06-13,Platinum,Referral
+C00964,2023-10-12,Silver,Referral
+C00965,2023-02-06,Silver,Referral
+C00966,2024-12-17,Silver,Paid Ads
+C00967,2021-04-04,Bronze,Social
+C00968,2022-09-23,Platinum,Paid Ads
+C00969,2022-05-08,Bronze,Paid Ads
+C00970,2021-07-18,Silver,Referral
+C00971,2024-07-02,Silver,Organic Search
+C00972,2022-12-25,Bronze,Referral
+C00973,2025-06-21,Platinum,Organic Search
+C00974,2023-10-28,Bronze,Paid Ads
+C00975,2022-08-12,Silver,Organic Search
+C00976,2024-05-17,Bronze,Email
+C00977,2021-01-10,Bronze,Referral
+C00978,2024-05-07,Gold,Referral
+C00979,2025-09-17,Gold,Organic Search
+C00980,2021-10-27,Gold,Email
+C00981,2025-10-03,Bronze,Organic Search
+C00982,2025-04-22,Bronze,Organic Search
+C00983,2025-09-18,Bronze,Social
+C00984,2023-12-09,Bronze,Organic Search
+C00985,2025-11-05,Bronze,Paid Ads
+C00986,2021-07-24,Bronze,Social
+C00987,2025-01-16,Bronze,Social
+C00988,2023-06-29,Silver,Paid Ads
+C00989,2025-02-04,Bronze,Referral
+C00990,2022-07-15,Bronze,Organic Search
+C00991,2022-04-15,Bronze,Paid Ads
+C00992,2021-02-06,Bronze,Referral
+C00993,2025-10-21,Platinum,Paid Ads
+C00994,2023-10-07,Silver,Paid Ads
+C00995,2024-06-11,Silver,Social
+C00996,2025-11-26,Silver,Social
+C00997,2021-10-13,Platinum,Social
+C00998,2025-05-22,Gold,Social
+C00999,2025-02-16,Bronze,Paid Ads
+C01000,2023-06-15,Bronze,Social
+C01001,2021-08-20,Silver,Social
+C01002,2025-01-29,Gold,Referral
+C01003,2024-02-15,Bronze,Email
+C01004,2023-07-22,Bronze,Organic Search
+C01005,2021-11-27,Bronze,Email
+C01006,2021-11-05,Silver,Organic Search
+C01007,2024-08-19,Silver,Referral
+C01008,2021-08-29,Platinum,Organic Search
+C01009,2025-12-30,Platinum,Paid Ads
+C01010,2022-06-12,Bronze,Referral
+C01011,2023-04-05,Bronze,Paid Ads
+C01012,2021-08-15,Bronze,Organic Search
+C01013,2022-06-29,Silver,Organic Search
+C01014,2021-06-29,Bronze,Paid Ads
+C01015,2024-02-14,Bronze,Email
+C01016,2025-08-17,Bronze,Social
+C01017,2024-07-26,Silver,Referral
+C01018,2023-07-06,Silver,Social
+C01019,2024-10-09,Silver,Referral
+C01020,2022-05-23,Bronze,Email
+C01021,2022-02-08,Bronze,Organic Search
+C01022,2021-11-18,Bronze,Social
+C01023,2021-11-29,Bronze,Email
+C01024,2025-07-09,Bronze,Social
+C01025,2024-11-17,Bronze,Email
+C01026,2022-10-21,Bronze,Organic Search
+C01027,2023-02-25,Silver,Social
+C01028,2024-03-27,Bronze,Organic Search
+C01029,2024-07-17,Silver,Paid Ads
+C01030,2024-09-22,Gold,Email
+C01031,2024-06-08,Bronze,Social
+C01032,2025-06-18,Bronze,Paid Ads
+C01033,2024-03-31,Silver,Organic Search
+C01034,2023-05-09,Silver,Social
+C01035,2023-06-11,Bronze,Referral
+C01036,2023-08-06,Bronze,Referral
+C01037,2021-11-03,Silver,Organic Search
+C01038,2021-09-23,Bronze,Social
+C01039,2025-12-22,Silver,Email
+C01040,2025-05-17,Bronze,Social
+C01041,2023-11-17,Bronze,Paid Ads
+C01042,2023-02-07,Bronze,Email
+C01043,2024-04-07,Silver,Referral
+C01044,2022-08-10,Bronze,Organic Search
+C01045,2025-03-16,Gold,Paid Ads
+C01046,2022-11-15,Bronze,Email
+C01047,2021-06-26,Gold,Referral
+C01048,2024-02-19,Bronze,Email
+C01049,2021-11-26,Silver,Paid Ads
+C01050,2024-12-17,Bronze,Social
+C01051,2023-06-01,Silver,Paid Ads
+C01052,2022-03-27,Gold,Organic Search
+C01053,2022-04-25,Bronze,Email
+C01054,2024-11-25,Platinum,Organic Search
+C01055,2022-05-01,Bronze,Paid Ads
+C01056,2021-05-09,Bronze,Referral
+C01057,2021-11-20,Bronze,Social
+C01058,2025-06-20,Bronze,Email
+C01059,2024-01-02,Gold,Email
+C01060,2022-12-03,Bronze,Organic Search
+C01061,2023-12-17,Silver,Paid Ads
+C01062,2025-08-14,Bronze,Organic Search
+C01063,2025-05-04,Silver,Social
+C01064,2022-01-09,Bronze,Organic Search
+C01065,2023-08-15,Silver,Social
+C01066,2023-01-19,Bronze,Email
+C01067,2024-07-03,Silver,Referral
+C01068,2022-04-13,Gold,Social
+C01069,2023-02-07,Bronze,Paid Ads
+C01070,2025-05-11,Gold,Social
+C01071,2022-11-18,Bronze,Email
+C01072,2023-05-31,Silver,Email
+C01073,2025-05-05,Silver,Email
+C01074,2022-11-11,Silver,Email
+C01075,2025-12-18,Bronze,Social
+C01076,2021-08-10,Bronze,Referral
+C01077,2021-03-04,Bronze,Referral
+C01078,2023-12-25,Silver,Email
+C01079,2024-04-13,Bronze,Email
+C01080,2023-12-10,Bronze,Social
+C01081,2022-04-08,Bronze,Social
+C01082,2023-03-21,Gold,Paid Ads
+C01083,2022-03-15,Gold,Email
+C01084,2022-07-16,Silver,Organic Search
+C01085,2024-03-21,Silver,Referral
+C01086,2023-11-16,Platinum,Paid Ads
+C01087,2021-07-03,Bronze,Email
+C01088,2021-04-18,Platinum,Paid Ads
+C01089,2025-11-25,Gold,Social
+C01090,2021-10-11,Bronze,Referral
+C01091,2025-11-25,Silver,Paid Ads
+C01092,2021-02-16,Platinum,Paid Ads
+C01093,2022-08-23,Bronze,Email
+C01094,2025-02-16,Bronze,Referral
+C01095,2024-05-09,Bronze,Email
+C01096,2025-09-19,Bronze,Email
+C01097,2021-06-16,Gold,Paid Ads
+C01098,2025-06-22,Silver,Social
+C01099,2021-02-17,Bronze,Organic Search
+C01100,2024-07-26,Silver,Email
+C01101,2022-01-09,Gold,Referral
+C01102,2025-10-14,Bronze,Email
+C01103,2021-05-03,Silver,Referral
+C01104,2024-07-26,Gold,Organic Search
+C01105,2021-01-01,Platinum,Paid Ads
+C01106,2023-10-05,Gold,Email
+C01107,2021-07-03,Silver,Referral
+C01108,2025-09-10,Bronze,Referral
+C01109,2021-01-14,Gold,Referral
+C01110,2025-05-20,Platinum,Organic Search
+C01111,2022-03-26,Bronze,Email
+C01112,2022-01-12,Bronze,Social
+C01113,2024-10-19,Bronze,Email
+C01114,2023-11-17,Gold,Paid Ads
+C01115,2024-11-02,Bronze,Social
+C01116,2023-08-19,Silver,Referral
+C01117,2022-01-05,Silver,Organic Search
+C01118,2022-08-11,Platinum,Paid Ads
+C01119,2022-03-02,Gold,Referral
+C01120,2022-03-17,Silver,Paid Ads
+C01121,2023-09-16,Silver,Paid Ads
+C01122,2025-05-26,Bronze,Organic Search
+C01123,2024-07-15,Bronze,Organic Search
+C01124,2025-03-09,Bronze,Organic Search
+C01125,2021-09-22,Silver,Referral
+C01126,2023-02-08,Gold,Referral
+C01127,2023-12-14,Silver,Paid Ads
+C01128,2022-07-26,Bronze,Paid Ads
+C01129,2021-04-03,Bronze,Social
+C01130,2025-04-04,Platinum,Organic Search
+C01131,2022-01-03,Silver,Organic Search
+C01132,2025-11-01,Silver,Referral
+C01133,2021-11-16,Bronze,Organic Search
+C01134,2024-12-25,Bronze,Email
+C01135,2022-07-10,Gold,Social
+C01136,2024-10-13,Bronze,Email
+C01137,2024-09-18,Bronze,Paid Ads
+C01138,2023-12-10,Bronze,Social
+C01139,2023-07-22,Bronze,Organic Search
+C01140,2022-12-28,Bronze,Organic Search
+C01141,2024-12-28,Bronze,Organic Search
+C01142,2023-06-18,Silver,Social
+C01143,2025-05-10,Bronze,Paid Ads
+C01144,2024-06-14,Bronze,Social
+C01145,2023-12-12,Silver,Social
+C01146,2023-05-21,Gold,Email
+C01147,2024-04-14,Bronze,Organic Search
+C01148,2025-09-03,Bronze,Social
+C01149,2021-01-28,Silver,Email
+C01150,2023-02-02,Silver,Email
+C01151,2024-11-19,Silver,Organic Search
+C01152,2022-12-30,Bronze,Email
+C01153,2022-05-22,Silver,Paid Ads
+C01154,2025-03-07,Gold,Organic Search
+C01155,2024-08-05,Bronze,Paid Ads
+C01156,2024-03-07,Platinum,Organic Search
+C01157,2024-06-14,Bronze,Referral
+C01158,2025-01-01,Silver,Email
+C01159,2021-07-16,Bronze,Organic Search
+C01160,2022-06-19,Silver,Social
+C01161,2024-10-26,Gold,Paid Ads
+C01162,2024-09-18,Bronze,Referral
+C01163,2024-04-16,Bronze,Paid Ads
+C01164,2025-07-15,Bronze,Referral
+C01165,2023-06-25,Platinum,Paid Ads
+C01166,2021-04-19,Gold,Paid Ads
+C01167,2025-04-17,Bronze,Email
+C01168,2022-04-03,Silver,Referral
+C01169,2022-03-23,Bronze,Paid Ads
+C01170,2024-12-06,Bronze,Paid Ads
+C01171,2023-08-08,Bronze,Paid Ads
+C01172,2025-05-06,Gold,Referral
+C01173,2022-01-05,Bronze,Paid Ads
+C01174,2024-08-09,Bronze,Organic Search
+C01175,2024-07-01,Gold,Paid Ads
+C01176,2024-07-28,Bronze,Email
+C01177,2025-10-27,Gold,Paid Ads
+C01178,2025-06-15,Silver,Paid Ads
+C01179,2021-02-10,Silver,Paid Ads
+C01180,2024-10-20,Silver,Social
+C01181,2022-05-17,Bronze,Paid Ads
+C01182,2021-07-05,Silver,Paid Ads
+C01183,2024-05-11,Bronze,Email
+C01184,2022-08-10,Bronze,Organic Search
+C01185,2024-09-11,Bronze,Paid Ads
+C01186,2023-11-02,Silver,Email
+C01187,2025-06-15,Bronze,Social
+C01188,2022-12-03,Platinum,Social
+C01189,2025-01-17,Platinum,Email
+C01190,2025-10-08,Bronze,Organic Search
+C01191,2024-12-06,Silver,Social
+C01192,2022-05-23,Silver,Referral
+C01193,2025-02-16,Silver,Paid Ads
+C01194,2021-12-31,Bronze,Email
+C01195,2023-05-15,Bronze,Referral
+C01196,2023-04-18,Bronze,Organic Search
+C01197,2023-06-17,Silver,Social
+C01198,2024-08-30,Silver,Social
+C01199,2021-10-27,Bronze,Social
+C01200,2024-02-19,Gold,Paid Ads
+C01201,2021-09-21,Bronze,Organic Search
+C01202,2024-09-11,Bronze,Referral
+C01203,2025-10-18,Bronze,Referral
+C01204,2024-12-28,Gold,Referral
+C01205,2021-10-29,Bronze,Paid Ads
+C01206,2024-10-15,Bronze,Paid Ads
+C01207,2022-01-04,Bronze,Social
+C01208,2024-04-02,Bronze,Email
+C01209,2021-11-18,Bronze,Referral
+C01210,2021-09-01,Bronze,Organic Search
+C01211,2024-04-09,Gold,Social
+C01212,2023-05-28,Bronze,Referral
+C01213,2021-01-22,Bronze,Email
+C01214,2023-07-02,Platinum,Social
+C01215,2024-07-26,Silver,Referral
+C01216,2025-08-07,Gold,Organic Search
+C01217,2025-05-03,Bronze,Paid Ads
+C01218,2022-09-14,Bronze,Email
+C01219,2023-02-13,Bronze,Social
+C01220,2025-05-30,Bronze,Paid Ads
+C01221,2023-06-11,Gold,Email
+C01222,2025-02-14,Bronze,Email
+C01223,2021-06-04,Bronze,Email
+C01224,2024-07-30,Gold,Paid Ads
+C01225,2021-05-21,Bronze,Paid Ads
+C01226,2021-03-07,Bronze,Referral
+C01227,2024-12-06,Silver,Email
+C01228,2024-04-27,Bronze,Email
+C01229,2024-06-19,Silver,Referral
+C01230,2024-09-19,Silver,Paid Ads
+C01231,2024-08-28,Gold,Organic Search
+C01232,2025-05-08,Bronze,Organic Search
+C01233,2024-10-15,Bronze,Organic Search
+C01234,2023-03-11,Gold,Paid Ads
+C01235,2022-11-08,Gold,Referral
+C01236,2022-07-28,Platinum,Paid Ads
+C01237,2024-08-21,Bronze,Social
+C01238,2025-12-04,Gold,Email
+C01239,2023-01-20,Bronze,Paid Ads
+C01240,2023-10-30,Silver,Paid Ads
+C01241,2021-02-25,Silver,Referral
+C01242,2025-09-29,Gold,Email
+C01243,2022-01-07,Silver,Paid Ads
+C01244,2022-04-04,Gold,Organic Search
+C01245,2022-11-11,Platinum,Referral
+C01246,2022-02-14,Gold,Paid Ads
+C01247,2021-02-09,Bronze,Social
+C01248,2024-07-04,Bronze,Organic Search
+C01249,2023-07-28,Bronze,Social
+C01250,2024-09-28,Silver,Email
+C01251,2023-08-28,Bronze,Social
+C01252,2024-05-07,Bronze,Social
+C01253,2022-09-11,Bronze,Paid Ads
+C01254,2021-08-24,Silver,Referral
+C01255,2024-02-28,Gold,Referral
+C01256,2024-08-14,Bronze,Referral
+C01257,2022-10-09,Bronze,Organic Search
+C01258,2025-02-01,Bronze,Email
+C01259,2025-09-04,Silver,Organic Search
+C01260,2023-12-25,Gold,Email
+C01261,2025-09-19,Bronze,Paid Ads
+C01262,2021-11-13,Silver,Organic Search
+C01263,2023-07-06,Silver,Organic Search
+C01264,2022-08-09,Gold,Email
+C01265,2021-06-09,Bronze,Paid Ads
+C01266,2023-04-17,Bronze,Social
+C01267,2022-05-10,Bronze,Referral
+C01268,2022-06-11,Gold,Referral
+C01269,2024-02-04,Bronze,Social
+C01270,2023-11-22,Bronze,Social
+C01271,2022-07-23,Platinum,Organic Search
+C01272,2022-12-30,Platinum,Email
+C01273,2025-01-25,Bronze,Organic Search
+C01274,2022-07-22,Bronze,Email
+C01275,2023-02-26,Bronze,Organic Search
+C01276,2025-01-24,Silver,Social
+C01277,2022-08-09,Bronze,Social
+C01278,2021-10-26,Bronze,Paid Ads
+C01279,2024-01-23,Silver,Organic Search
+C01280,2022-09-05,Bronze,Social
+C01281,2024-09-23,Silver,Social
+C01282,2023-12-13,Silver,Organic Search
+C01283,2022-03-16,Bronze,Social
+C01284,2025-10-23,Bronze,Organic Search
+C01285,2024-12-19,Platinum,Paid Ads
+C01286,2023-01-05,Silver,Organic Search
+C01287,2022-04-27,Bronze,Email
+C01288,2025-05-23,Gold,Referral
+C01289,2023-09-29,Bronze,Email
+C01290,2023-09-03,Bronze,Social
+C01291,2023-03-22,Platinum,Social
+C01292,2021-12-12,Silver,Paid Ads
+C01293,2023-06-21,Bronze,Organic Search
+C01294,2025-08-23,Silver,Email
+C01295,2021-09-12,Silver,Paid Ads
+C01296,2021-09-11,Silver,Social
+C01297,2023-08-20,Bronze,Paid Ads
+C01298,2025-03-07,Silver,Paid Ads
+C01299,2021-12-02,Bronze,Email
+C01300,2021-04-01,Bronze,Email
+C01301,2022-06-28,Bronze,Email
+C01302,2022-01-29,Bronze,Social
+C01303,2025-04-28,Silver,Paid Ads
+C01304,2023-03-06,Platinum,Paid Ads
+C01305,2024-10-07,Silver,Paid Ads
+C01306,2022-11-19,Bronze,Social
+C01307,2024-05-09,Silver,Email
+C01308,2021-01-30,Platinum,Email
+C01309,2024-07-15,Gold,Referral
+C01310,2021-07-17,Gold,Email
+C01311,2024-11-08,Gold,Email
+C01312,2022-02-24,Bronze,Social
+C01313,2021-03-14,Platinum,Social
+C01314,2023-12-18,Silver,Paid Ads
+C01315,2022-05-20,Silver,Paid Ads
+C01316,2021-02-04,Silver,Email
+C01317,2021-11-07,Bronze,Organic Search
+C01318,2024-05-15,Bronze,Referral
+C01319,2025-04-21,Silver,Referral
+C01320,2022-04-26,Bronze,Email
+C01321,2024-04-06,Gold,Organic Search
+C01322,2025-07-23,Silver,Social
+C01323,2023-05-30,Bronze,Referral
+C01324,2025-01-04,Silver,Referral
+C01325,2025-03-25,Gold,Email
+C01326,2024-08-31,Bronze,Email
+C01327,2021-04-11,Gold,Referral
+C01328,2022-03-23,Silver,Referral
+C01329,2021-01-24,Silver,Social
+C01330,2021-04-25,Bronze,Email
+C01331,2021-08-14,Silver,Paid Ads
+C01332,2021-05-13,Bronze,Social
+C01333,2022-04-26,Gold,Paid Ads
+C01334,2021-01-05,Silver,Email
+C01335,2023-01-19,Bronze,Organic Search
+C01336,2025-05-06,Gold,Paid Ads
+C01337,2021-08-31,Gold,Organic Search
+C01338,2022-03-29,Bronze,Email
+C01339,2023-10-06,Bronze,Referral
+C01340,2023-09-21,Bronze,Paid Ads
+C01341,2024-02-09,Bronze,Organic Search
+C01342,2023-04-23,Bronze,Referral
+C01343,2023-08-01,Gold,Referral
+C01344,2021-03-13,Silver,Referral
+C01345,2023-01-13,Silver,Paid Ads
+C01346,2025-06-29,Silver,Email
+C01347,2024-09-06,Bronze,Email
+C01348,2024-05-16,Silver,Referral
+C01349,2024-11-09,Bronze,Referral
+C01350,2023-06-12,Bronze,Organic Search
+C01351,2022-06-19,Gold,Referral
+C01352,2024-05-09,Gold,Referral
+C01353,2021-06-23,Gold,Social
+C01354,2024-11-04,Bronze,Paid Ads
+C01355,2022-09-29,Bronze,Email
+C01356,2023-07-29,Silver,Social
+C01357,2024-05-23,Silver,Paid Ads
+C01358,2025-03-21,Gold,Organic Search
+C01359,2021-02-26,Gold,Email
+C01360,2024-06-17,Bronze,Email
+C01361,2022-11-21,Gold,Email
+C01362,2025-08-25,Bronze,Paid Ads
+C01363,2024-11-03,Bronze,Social
+C01364,2023-05-27,Bronze,Social
+C01365,2023-09-21,Bronze,Email
+C01366,2023-12-21,Silver,Organic Search
+C01367,2025-04-18,Bronze,Paid Ads
+C01368,2023-04-12,Gold,Referral
+C01369,2021-08-15,Bronze,Social
+C01370,2024-10-15,Silver,Social
+C01371,2023-07-27,Silver,Paid Ads
+C01372,2021-09-07,Bronze,Paid Ads
+C01373,2024-06-25,Silver,Social
+C01374,2025-08-12,Platinum,Social
+C01375,2023-01-26,Bronze,Social
+C01376,2023-04-14,Bronze,Social
+C01377,2023-04-05,Silver,Referral
+C01378,2024-02-23,Silver,Email
+C01379,2023-06-18,Bronze,Email
+C01380,2022-05-05,Bronze,Social
+C01381,2021-10-10,Silver,Social
+C01382,2021-12-07,Bronze,Paid Ads
+C01383,2023-07-29,Bronze,Email
+C01384,2024-09-25,Silver,Paid Ads
+C01385,2022-04-03,Bronze,Paid Ads
+C01386,2024-08-14,Bronze,Paid Ads
+C01387,2023-01-14,Silver,Organic Search
+C01388,2021-05-06,Bronze,Social
+C01389,2022-01-20,Bronze,Paid Ads
+C01390,2021-10-07,Bronze,Email
+C01391,2022-12-10,Platinum,Referral
+C01392,2024-03-21,Bronze,Organic Search
+C01393,2024-08-24,Silver,Paid Ads
+C01394,2022-10-22,Bronze,Social
+C01395,2023-06-03,Silver,Email
+C01396,2021-02-02,Platinum,Paid Ads
+C01397,2025-01-15,Bronze,Paid Ads
+C01398,2021-12-30,Silver,Organic Search
+C01399,2025-01-12,Bronze,Paid Ads
+C01400,2022-03-28,Bronze,Paid Ads
+C01401,2021-10-14,Silver,Email
+C01402,2023-10-14,Silver,Email
+C01403,2021-04-20,Platinum,Referral
+C01404,2022-06-16,Gold,Social
+C01405,2022-06-28,Bronze,Referral
+C01406,2023-04-27,Bronze,Paid Ads
+C01407,2023-08-22,Bronze,Paid Ads
+C01408,2024-06-21,Bronze,Email
+C01409,2022-07-25,Bronze,Email
+C01410,2022-02-10,Silver,Referral
+C01411,2021-03-20,Silver,Email
+C01412,2025-04-18,Silver,Paid Ads
+C01413,2023-08-13,Bronze,Social
+C01414,2023-07-17,Silver,Paid Ads
+C01415,2023-06-16,Silver,Referral
+C01416,2023-06-24,Bronze,Paid Ads
+C01417,2024-08-10,Platinum,Paid Ads
+C01418,2024-05-03,Silver,Organic Search
+C01419,2022-03-29,Gold,Organic Search
+C01420,2021-12-25,Silver,Organic Search
+C01421,2021-04-30,Gold,Email
+C01422,2025-05-14,Bronze,Paid Ads
+C01423,2024-06-07,Silver,Organic Search
+C01424,2025-05-16,Bronze,Email
+C01425,2024-06-27,Bronze,Paid Ads
+C01426,2023-09-04,Silver,Social
+C01427,2021-01-01,Gold,Social
+C01428,2025-02-14,Platinum,Social
+C01429,2022-12-04,Platinum,Email
+C01430,2021-10-14,Bronze,Referral
+C01431,2022-04-14,Bronze,Referral
+C01432,2023-04-28,Bronze,Organic Search
+C01433,2025-12-09,Bronze,Email
+C01434,2023-02-20,Silver,Social
+C01435,2023-10-24,Silver,Referral
+C01436,2021-01-01,Gold,Organic Search
+C01437,2021-12-28,Silver,Organic Search
+C01438,2024-01-02,Bronze,Referral
+C01439,2023-12-09,Silver,Referral
+C01440,2024-07-04,Bronze,Organic Search
+C01441,2021-11-06,Silver,Referral
+C01442,2021-04-28,Gold,Organic Search
+C01443,2024-01-05,Silver,Paid Ads
+C01444,2025-12-01,Bronze,Social
+C01445,2025-05-27,Silver,Paid Ads
+C01446,2024-03-21,Bronze,Paid Ads
+C01447,2023-09-09,Bronze,Email
+C01448,2021-08-14,Bronze,Paid Ads
+C01449,2023-08-16,Silver,Organic Search
+C01450,2023-06-28,Platinum,Organic Search
+C01451,2021-03-11,Bronze,Social
+C01452,2025-06-07,Silver,Social
+C01453,2024-02-07,Bronze,Paid Ads
+C01454,2023-02-20,Gold,Organic Search
+C01455,2021-05-03,Bronze,Email
+C01456,2022-08-30,Silver,Organic Search
+C01457,2023-11-12,Silver,Social
+C01458,2025-09-14,Bronze,Email
+C01459,2023-10-21,Bronze,Social
+C01460,2022-09-02,Gold,Social
+C01461,2022-05-01,Silver,Email
+C01462,2021-11-29,Gold,Organic Search
+C01463,2025-10-15,Silver,Organic Search
+C01464,2024-09-20,Bronze,Social
+C01465,2021-11-07,Bronze,Organic Search
+C01466,2024-06-24,Bronze,Social
+C01467,2022-07-07,Silver,Social
+C01468,2022-12-30,Bronze,Referral
+C01469,2025-04-08,Bronze,Paid Ads
+C01470,2024-09-28,Bronze,Email
+C01471,2025-10-09,Gold,Organic Search
+C01472,2024-04-18,Bronze,Social
+C01473,2025-08-30,Bronze,Organic Search
+C01474,2021-08-16,Silver,Paid Ads
+C01475,2024-12-11,Bronze,Email
+C01476,2023-04-25,Bronze,Referral
+C01477,2021-08-14,Platinum,Social
+C01478,2023-12-17,Silver,Email
+C01479,2021-02-26,Platinum,Email
+C01480,2023-11-20,Bronze,Email
+C01481,2022-12-02,Bronze,Social
+C01482,2025-06-20,Silver,Organic Search
+C01483,2024-09-29,Silver,Organic Search
+C01484,2024-03-30,Gold,Social
+C01485,2025-12-26,Gold,Email
+C01486,2023-05-20,Bronze,Organic Search
+C01487,2025-03-07,Bronze,Paid Ads
+C01488,2023-04-03,Silver,Paid Ads
+C01489,2025-06-08,Bronze,Paid Ads
+C01490,2024-07-19,Bronze,Social
+C01491,2022-12-31,Bronze,Organic Search
+C01492,2021-10-31,Bronze,Paid Ads
+C01493,2022-05-13,Bronze,Email
+C01494,2025-03-14,Bronze,Paid Ads
+C01495,2023-03-27,Silver,Organic Search
+C01496,2023-11-23,Gold,Social
+C01497,2023-03-29,Bronze,Paid Ads
+C01498,2022-04-28,Bronze,Social
+C01499,2024-01-07,Bronze,Organic Search
+C01500,2022-01-03,Silver,Organic Search
+C01501,2021-03-13,Bronze,Organic Search
+C01502,2024-10-31,Silver,Referral
+C01503,2023-10-30,Bronze,Email
+C01504,2025-10-16,Bronze,Organic Search
+C01505,2021-10-18,Bronze,Paid Ads
+C01506,2021-01-26,Bronze,Paid Ads
+C01507,2021-07-20,Bronze,Organic Search
+C01508,2024-04-11,Bronze,Social
+C01509,2023-05-08,Bronze,Paid Ads
+C01510,2021-07-05,Bronze,Social
+C01511,2023-11-02,Bronze,Paid Ads
+C01512,2021-05-14,Bronze,Referral
+C01513,2024-06-26,Platinum,Social
+C01514,2021-08-12,Gold,Referral
+C01515,2022-08-25,Gold,Social
+C01516,2025-05-16,Silver,Email
+C01517,2025-08-20,Gold,Social
+C01518,2025-04-20,Platinum,Paid Ads
+C01519,2021-05-03,Bronze,Organic Search
+C01520,2024-12-11,Gold,Paid Ads
+C01521,2025-10-03,Silver,Referral
+C01522,2023-08-09,Bronze,Organic Search
+C01523,2024-07-19,Silver,Email
+C01524,2021-10-02,Silver,Referral
+C01525,2022-12-05,Bronze,Organic Search
+C01526,2022-08-06,Silver,Referral
+C01527,2024-12-22,Platinum,Social
+C01528,2021-02-16,Gold,Organic Search
+C01529,2023-10-11,Bronze,Email
+C01530,2024-01-22,Gold,Organic Search
+C01531,2024-08-04,Bronze,Social
+C01532,2021-10-05,Bronze,Organic Search
+C01533,2021-05-19,Bronze,Email
+C01534,2022-05-08,Bronze,Email
+C01535,2022-09-16,Silver,Email
+C01536,2024-03-12,Bronze,Email
+C01537,2022-08-18,Gold,Organic Search
+C01538,2023-09-04,Bronze,Social
+C01539,2023-11-24,Gold,Social
+C01540,2021-11-13,Bronze,Email
+C01541,2024-09-27,Bronze,Email
+C01542,2025-11-14,Silver,Social
+C01543,2021-12-19,Bronze,Organic Search
+C01544,2025-01-11,Gold,Paid Ads
+C01545,2024-09-20,Silver,Social
+C01546,2024-09-10,Silver,Organic Search
+C01547,2024-01-14,Silver,Organic Search
+C01548,2025-09-03,Silver,Organic Search
+C01549,2024-05-10,Silver,Organic Search
+C01550,2024-02-13,Bronze,Social
+C01551,2023-01-11,Bronze,Paid Ads
+C01552,2024-03-24,Bronze,Paid Ads
+C01553,2021-11-22,Silver,Referral
+C01554,2021-12-29,Gold,Email
+C01555,2023-03-31,Bronze,Email
+C01556,2025-09-11,Gold,Email
+C01557,2022-08-01,Silver,Organic Search
+C01558,2022-05-15,Bronze,Email
+C01559,2023-03-21,Gold,Paid Ads
+C01560,2022-02-10,Silver,Paid Ads
+C01561,2024-04-16,Bronze,Referral
+C01562,2025-12-01,Silver,Paid Ads
+C01563,2021-08-23,Gold,Paid Ads
+C01564,2025-02-15,Bronze,Organic Search
+C01565,2025-11-06,Silver,Paid Ads
+C01566,2024-11-03,Silver,Email
+C01567,2022-05-28,Gold,Referral
+C01568,2022-10-27,Bronze,Referral
+C01569,2025-06-30,Silver,Social
+C01570,2024-04-06,Silver,Email
+C01571,2023-05-11,Bronze,Email
+C01572,2023-06-29,Silver,Referral
+C01573,2024-02-29,Silver,Organic Search
+C01574,2024-01-27,Silver,Email
+C01575,2023-09-07,Bronze,Organic Search
+C01576,2021-05-15,Silver,Organic Search
+C01577,2024-10-09,Bronze,Social
+C01578,2023-11-19,Bronze,Paid Ads
+C01579,2022-01-14,Bronze,Organic Search
+C01580,2022-12-29,Bronze,Organic Search
+C01581,2025-05-28,Bronze,Paid Ads
+C01582,2021-05-05,Gold,Referral
+C01583,2022-10-17,Gold,Organic Search
+C01584,2022-06-25,Gold,Paid Ads
+C01585,2023-03-04,Silver,Social
+C01586,2023-01-02,Bronze,Organic Search
+C01587,2024-06-07,Bronze,Email
+C01588,2022-02-19,Silver,Social
+C01589,2022-02-04,Silver,Social
+C01590,2024-07-25,Silver,Paid Ads
+C01591,2025-04-13,Silver,Referral
+C01592,2025-08-20,Silver,Paid Ads
+C01593,2025-12-11,Silver,Email
+C01594,2023-06-26,Gold,Paid Ads
+C01595,2022-01-22,Bronze,Referral
+C01596,2021-07-05,Platinum,Referral
+C01597,2022-12-29,Silver,Referral
+C01598,2021-04-15,Gold,Referral
+C01599,2025-07-23,Bronze,Paid Ads
+C01600,2022-09-12,Bronze,Email
+C01601,2025-05-30,Bronze,Referral
+C01602,2024-06-14,Platinum,Referral
+C01603,2024-11-07,Silver,Organic Search
+C01604,2024-07-04,Silver,Organic Search
+C01605,2022-07-27,Silver,Referral
+C01606,2021-10-17,Bronze,Referral
+C01607,2024-03-04,Gold,Referral
+C01608,2021-07-20,Silver,Paid Ads
+C01609,2024-01-27,Platinum,Referral
+C01610,2024-04-06,Bronze,Referral
+C01611,2024-11-18,Bronze,Referral
+C01612,2024-05-03,Silver,Referral
+C01613,2024-07-21,Gold,Paid Ads
+C01614,2024-06-03,Bronze,Social
+C01615,2025-05-08,Silver,Paid Ads
+C01616,2024-08-30,Bronze,Paid Ads
+C01617,2024-10-18,Silver,Paid Ads
+C01618,2025-06-03,Bronze,Paid Ads
+C01619,2024-06-21,Bronze,Email
+C01620,2023-08-03,Bronze,Paid Ads
+C01621,2023-01-24,Silver,Social
+C01622,2023-05-04,Gold,Referral
+C01623,2022-01-20,Bronze,Social
+C01624,2023-02-18,Bronze,Organic Search
+C01625,2021-09-10,Silver,Email
+C01626,2025-06-24,Gold,Social
+C01627,2021-05-29,Platinum,Referral
+C01628,2023-04-22,Bronze,Referral
+C01629,2021-09-27,Silver,Email
+C01630,2025-06-16,Platinum,Social
+C01631,2022-06-11,Silver,Email
+C01632,2023-01-07,Bronze,Paid Ads
+C01633,2025-05-17,Silver,Social
+C01634,2023-11-03,Bronze,Paid Ads
+C01635,2022-05-19,Gold,Organic Search
+C01636,2025-05-11,Silver,Referral
+C01637,2021-10-30,Gold,Referral
+C01638,2025-11-01,Silver,Paid Ads
+C01639,2024-08-31,Bronze,Organic Search
+C01640,2022-03-20,Gold,Paid Ads
+C01641,2024-03-06,Silver,Organic Search
+C01642,2021-12-19,Silver,Social
+C01643,2025-05-25,Gold,Social
+C01644,2024-04-17,Bronze,Social
+C01645,2023-09-18,Gold,Email
+C01646,2024-02-23,Silver,Referral
+C01647,2023-11-26,Bronze,Social
+C01648,2024-07-06,Silver,Organic Search
+C01649,2021-10-10,Bronze,Social
+C01650,2025-12-02,Silver,Email
+C01651,2024-12-20,Bronze,Paid Ads
+C01652,2023-11-22,Silver,Referral
+C01653,2023-01-15,Platinum,Paid Ads
+C01654,2024-02-24,Platinum,Email
+C01655,2024-01-15,Bronze,Referral
+C01656,2022-05-25,Bronze,Organic Search
+C01657,2025-04-27,Silver,Social
+C01658,2022-03-18,Bronze,Email
+C01659,2023-08-10,Silver,Organic Search
+C01660,2022-07-16,Bronze,Organic Search
+C01661,2025-07-23,Bronze,Organic Search
+C01662,2022-12-15,Bronze,Organic Search
+C01663,2024-01-13,Silver,Email
+C01664,2021-07-25,Bronze,Email
+C01665,2023-12-23,Bronze,Paid Ads
+C01666,2022-07-16,Platinum,Paid Ads
+C01667,2022-05-12,Bronze,Referral
+C01668,2022-01-01,Silver,Email
+C01669,2021-07-11,Bronze,Referral
+C01670,2021-01-10,Silver,Referral
+C01671,2024-06-19,Silver,Organic Search
+C01672,2024-09-04,Bronze,Organic Search
+C01673,2023-02-20,Silver,Paid Ads
+C01674,2025-03-18,Silver,Organic Search
+C01675,2022-06-24,Bronze,Paid Ads
+C01676,2023-09-09,Silver,Organic Search
+C01677,2025-02-02,Platinum,Referral
+C01678,2023-10-11,Gold,Referral
+C01679,2024-04-21,Silver,Social
+C01680,2021-12-09,Silver,Social
+C01681,2023-05-12,Silver,Organic Search
+C01682,2025-04-08,Platinum,Social
+C01683,2025-03-20,Bronze,Social
+C01684,2025-12-27,Platinum,Email
+C01685,2024-03-30,Bronze,Referral
+C01686,2025-09-06,Platinum,Paid Ads
+C01687,2021-01-17,Bronze,Social
+C01688,2024-08-02,Gold,Social
+C01689,2025-11-10,Bronze,Organic Search
+C01690,2024-01-13,Silver,Email
+C01691,2023-05-28,Bronze,Paid Ads
+C01692,2022-11-29,Silver,Social
+C01693,2024-06-08,Platinum,Email
+C01694,2025-10-31,Gold,Email
+C01695,2022-06-09,Gold,Email
+C01696,2025-11-03,Bronze,Email
+C01697,2021-05-14,Bronze,Referral
+C01698,2023-11-09,Gold,Referral
+C01699,2021-02-14,Silver,Paid Ads
+C01700,2025-08-10,Silver,Paid Ads
+C01701,2023-12-10,Gold,Paid Ads
+C01702,2022-12-23,Bronze,Organic Search
+C01703,2022-10-18,Bronze,Organic Search
+C01704,2022-08-10,Bronze,Social
+C01705,2021-03-08,Bronze,Social
+C01706,2021-01-22,Bronze,Paid Ads
+C01707,2024-11-13,Gold,Paid Ads
+C01708,2021-01-28,Bronze,Paid Ads
+C01709,2023-10-25,Silver,Social
+C01710,2025-01-23,Bronze,Organic Search
+C01711,2024-02-16,Bronze,Organic Search
+C01712,2024-02-14,Silver,Paid Ads
+C01713,2021-09-16,Silver,Email
+C01714,2024-05-27,Silver,Email
+C01715,2023-04-19,Bronze,Email
+C01716,2023-11-15,Bronze,Email
+C01717,2023-05-25,Bronze,Email
+C01718,2023-12-17,Platinum,Referral
+C01719,2022-05-08,Gold,Referral
+C01720,2024-05-02,Platinum,Social
+C01721,2025-10-21,Bronze,Organic Search
+C01722,2023-03-15,Bronze,Email
+C01723,2025-01-29,Bronze,Organic Search
+C01724,2022-02-20,Gold,Referral
+C01725,2023-10-15,Gold,Email
+C01726,2022-05-27,Bronze,Paid Ads
+C01727,2021-12-30,Platinum,Social
+C01728,2025-04-20,Silver,Organic Search
+C01729,2021-03-08,Bronze,Social
+C01730,2023-11-06,Bronze,Email
+C01731,2025-04-01,Bronze,Social
+C01732,2024-08-03,Silver,Referral
+C01733,2021-09-03,Silver,Email
+C01734,2022-05-30,Bronze,Email
+C01735,2025-05-24,Bronze,Paid Ads
+C01736,2021-11-16,Gold,Paid Ads
+C01737,2022-03-19,Bronze,Referral
+C01738,2025-03-03,Silver,Referral
+C01739,2023-08-15,Bronze,Email
+C01740,2023-10-25,Bronze,Organic Search
+C01741,2023-03-20,Bronze,Social
+C01742,2024-03-31,Silver,Social
+C01743,2021-01-29,Bronze,Organic Search
+C01744,2022-05-27,Bronze,Referral
+C01745,2025-12-20,Bronze,Paid Ads
+C01746,2024-08-15,Bronze,Paid Ads
+C01747,2025-09-29,Platinum,Email
+C01748,2021-11-24,Gold,Paid Ads
+C01749,2023-07-28,Bronze,Email
+C01750,2023-02-20,Bronze,Organic Search
+C01751,2023-11-04,Gold,Paid Ads
+C01752,2023-09-10,Bronze,Referral
+C01753,2025-04-01,Silver,Referral
+C01754,2022-06-02,Silver,Organic Search
+C01755,2025-11-29,Silver,Organic Search
+C01756,2023-08-18,Bronze,Organic Search
+C01757,2025-05-19,Platinum,Social
+C01758,2025-05-22,Bronze,Email
+C01759,2021-04-07,Silver,Email
+C01760,2023-04-01,Bronze,Referral
+C01761,2023-02-05,Gold,Paid Ads
+C01762,2023-05-24,Bronze,Email
+C01763,2025-03-30,Bronze,Referral
+C01764,2021-06-12,Silver,Referral
+C01765,2024-06-09,Bronze,Paid Ads
+C01766,2023-02-16,Silver,Paid Ads
+C01767,2023-10-21,Gold,Email
+C01768,2024-10-12,Gold,Email
+C01769,2023-11-02,Silver,Email
+C01770,2025-08-15,Bronze,Social
+C01771,2025-05-01,Silver,Referral
+C01772,2023-04-16,Gold,Social
+C01773,2025-11-15,Bronze,Paid Ads
+C01774,2024-10-16,Bronze,Social
+C01775,2025-07-20,Bronze,Paid Ads
+C01776,2022-02-25,Bronze,Email
+C01777,2022-08-08,Silver,Social
+C01778,2024-09-20,Bronze,Email
+C01779,2023-01-03,Silver,Referral
+C01780,2024-08-25,Bronze,Email
+C01781,2025-05-31,Silver,Social
+C01782,2025-08-23,Bronze,Organic Search
+C01783,2024-05-08,Bronze,Organic Search
+C01784,2021-07-17,Bronze,Social
+C01785,2021-01-10,Platinum,Social
+C01786,2022-07-17,Silver,Organic Search
+C01787,2024-06-23,Bronze,Organic Search
+C01788,2022-10-24,Gold,Referral
+C01789,2024-06-01,Bronze,Referral
+C01790,2024-02-18,Gold,Paid Ads
+C01791,2022-09-20,Gold,Referral
+C01792,2022-03-21,Bronze,Referral
+C01793,2023-06-11,Gold,Social
+C01794,2022-05-02,Gold,Organic Search
+C01795,2021-03-17,Platinum,Organic Search
+C01796,2023-11-02,Gold,Paid Ads
+C01797,2022-04-01,Bronze,Email
+C01798,2022-03-03,Silver,Social
+C01799,2023-11-06,Gold,Referral
+C01800,2022-01-28,Bronze,Paid Ads
+C01801,2021-06-21,Silver,Social
+C01802,2021-01-03,Gold,Organic Search
+C01803,2021-12-09,Silver,Paid Ads
+C01804,2022-07-04,Silver,Referral
+C01805,2024-12-29,Silver,Organic Search
+C01806,2023-12-11,Silver,Referral
+C01807,2021-09-01,Bronze,Social
+C01808,2021-03-28,Bronze,Paid Ads
+C01809,2021-12-25,Bronze,Organic Search
+C01810,2023-05-16,Gold,Organic Search
+C01811,2023-11-28,Gold,Paid Ads
+C01812,2022-08-26,Silver,Email
+C01813,2021-05-14,Bronze,Referral
+C01814,2025-03-23,Bronze,Paid Ads
+C01815,2022-12-14,Silver,Social
+C01816,2021-04-22,Bronze,Referral
+C01817,2025-01-22,Bronze,Paid Ads
+C01818,2021-04-26,Bronze,Referral
+C01819,2023-05-01,Bronze,Referral
+C01820,2023-09-19,Bronze,Referral
+C01821,2021-03-22,Silver,Paid Ads
+C01822,2022-02-15,Gold,Email
+C01823,2024-01-26,Silver,Social
+C01824,2021-10-26,Silver,Email
+C01825,2022-07-02,Gold,Referral
+C01826,2024-04-01,Bronze,Paid Ads
+C01827,2021-05-09,Silver,Social
+C01828,2025-10-10,Bronze,Organic Search
+C01829,2025-07-14,Bronze,Social
+C01830,2025-07-27,Gold,Social
+C01831,2021-11-08,Silver,Social
+C01832,2024-07-30,Gold,Organic Search
+C01833,2023-01-06,Silver,Referral
+C01834,2022-04-16,Gold,Organic Search
+C01835,2022-11-15,Silver,Email
+C01836,2023-04-16,Bronze,Social
+C01837,2022-11-18,Bronze,Social
+C01838,2021-09-24,Silver,Email
+C01839,2022-10-06,Silver,Email
+C01840,2025-09-16,Gold,Organic Search
+C01841,2022-01-26,Bronze,Referral
+C01842,2024-08-18,Bronze,Paid Ads
+C01843,2022-12-03,Bronze,Social
+C01844,2022-12-03,Bronze,Paid Ads
+C01845,2021-08-07,Silver,Organic Search
+C01846,2024-08-17,Bronze,Email
+C01847,2025-06-06,Bronze,Paid Ads
+C01848,2023-01-11,Bronze,Referral
+C01849,2024-11-20,Gold,Social
+C01850,2023-03-27,Silver,Social
+C01851,2024-03-27,Bronze,Paid Ads
+C01852,2025-12-25,Silver,Email
+C01853,2025-10-18,Bronze,Social
+C01854,2022-09-03,Bronze,Organic Search
+C01855,2025-05-27,Bronze,Email
+C01856,2022-05-13,Platinum,Email
+C01857,2023-06-24,Silver,Paid Ads
+C01858,2022-10-22,Bronze,Email
+C01859,2024-10-01,Bronze,Referral
+C01860,2021-12-03,Silver,Paid Ads
+C01861,2021-06-10,Bronze,Email
+C01862,2023-06-04,Silver,Referral
+C01863,2025-05-21,Bronze,Email
+C01864,2021-10-17,Bronze,Email
+C01865,2025-12-07,Bronze,Email
+C01866,2024-09-23,Gold,Social
+C01867,2024-02-23,Gold,Organic Search
+C01868,2024-12-24,Gold,Organic Search
+C01869,2023-03-25,Bronze,Paid Ads
+C01870,2022-05-27,Bronze,Email
+C01871,2025-04-05,Silver,Email
+C01872,2021-12-30,Silver,Email
+C01873,2021-09-25,Bronze,Organic Search
+C01874,2022-09-08,Bronze,Organic Search
+C01875,2024-08-25,Platinum,Organic Search
+C01876,2023-03-25,Bronze,Paid Ads
+C01877,2021-07-30,Silver,Referral
+C01878,2025-11-06,Gold,Paid Ads
+C01879,2021-11-04,Bronze,Referral
+C01880,2023-08-23,Bronze,Email
+C01881,2023-05-23,Silver,Organic Search
+C01882,2022-04-21,Platinum,Email
+C01883,2021-11-05,Bronze,Email
+C01884,2021-04-12,Bronze,Organic Search
+C01885,2024-11-28,Bronze,Paid Ads
+C01886,2024-03-23,Silver,Email
+C01887,2023-11-20,Platinum,Organic Search
+C01888,2022-11-23,Gold,Paid Ads
+C01889,2024-06-18,Silver,Paid Ads
+C01890,2025-12-15,Silver,Paid Ads
+C01891,2023-04-13,Bronze,Paid Ads
+C01892,2023-02-23,Silver,Organic Search
+C01893,2024-08-23,Bronze,Email
+C01894,2025-12-08,Gold,Paid Ads
+C01895,2024-10-20,Bronze,Email
+C01896,2025-11-20,Bronze,Organic Search
+C01897,2024-10-26,Platinum,Social
+C01898,2025-09-04,Silver,Organic Search
+C01899,2025-11-28,Silver,Paid Ads
+C01900,2022-09-11,Bronze,Organic Search
+C01901,2023-06-25,Gold,Social
+C01902,2022-02-27,Bronze,Paid Ads
+C01903,2023-07-03,Gold,Referral
+C01904,2024-07-02,Gold,Paid Ads
+C01905,2024-03-20,Platinum,Paid Ads
+C01906,2025-08-08,Bronze,Email
+C01907,2022-09-08,Gold,Referral
+C01908,2025-11-06,Bronze,Email
+C01909,2023-11-01,Gold,Social
+C01910,2021-07-21,Bronze,Social
+C01911,2021-03-18,Bronze,Organic Search
+C01912,2024-08-28,Bronze,Email
+C01913,2024-09-27,Gold,Organic Search
+C01914,2023-07-14,Bronze,Paid Ads
+C01915,2021-08-09,Bronze,Organic Search
+C01916,2022-10-13,Silver,Paid Ads
+C01917,2024-03-06,Bronze,Social
+C01918,2024-02-26,Silver,Paid Ads
+C01919,2025-01-26,Silver,Paid Ads
+C01920,2023-10-06,Bronze,Social
+C01921,2024-01-07,Bronze,Paid Ads
+C01922,2023-03-06,Gold,Social
+C01923,2021-08-28,Bronze,Organic Search
+C01924,2024-10-17,Silver,Social
+C01925,2023-05-04,Bronze,Organic Search
+C01926,2021-03-16,Silver,Referral
+C01927,2023-07-02,Platinum,Email
+C01928,2024-01-30,Bronze,Referral
+C01929,2023-07-20,Platinum,Referral
+C01930,2021-12-24,Bronze,Paid Ads
+C01931,2022-09-21,Bronze,Paid Ads
+C01932,2024-10-07,Platinum,Email
+C01933,2025-10-29,Silver,Referral
+C01934,2021-05-17,Bronze,Social
+C01935,2022-07-30,Bronze,Paid Ads
+C01936,2022-03-27,Silver,Email
+C01937,2021-05-19,Gold,Social
+C01938,2025-01-07,Gold,Paid Ads
+C01939,2025-01-03,Gold,Organic Search
+C01940,2025-04-22,Bronze,Social
+C01941,2022-08-30,Silver,Email
+C01942,2022-02-04,Platinum,Email
+C01943,2021-07-02,Bronze,Referral
+C01944,2024-01-08,Platinum,Paid Ads
+C01945,2021-02-05,Bronze,Email
+C01946,2024-11-11,Bronze,Referral
+C01947,2021-03-29,Gold,Organic Search
+C01948,2022-05-16,Bronze,Email
+C01949,2023-03-21,Bronze,Organic Search
+C01950,2023-03-05,Gold,Organic Search
+C01951,2025-04-25,Silver,Email
+C01952,2024-04-17,Silver,Referral
+C01953,2022-04-18,Bronze,Email
+C01954,2023-04-17,Silver,Social
+C01955,2023-10-09,Silver,Social
+C01956,2023-12-14,Bronze,Email
+C01957,2021-11-26,Bronze,Email
+C01958,2021-09-17,Platinum,Referral
+C01959,2023-10-29,Platinum,Email
+C01960,2024-02-28,Bronze,Referral
+C01961,2025-03-16,Bronze,Referral
+C01962,2023-07-05,Bronze,Organic Search
+C01963,2024-05-11,Bronze,Organic Search
+C01964,2021-06-08,Silver,Paid Ads
+C01965,2023-04-08,Bronze,Organic Search
+C01966,2025-06-05,Platinum,Referral
+C01967,2024-07-21,Bronze,Organic Search
+C01968,2025-02-04,Gold,Social
+C01969,2024-02-29,Silver,Referral
+C01970,2021-05-01,Bronze,Social
+C01971,2023-06-21,Silver,Organic Search
+C01972,2023-01-05,Bronze,Organic Search
+C01973,2021-07-30,Gold,Referral
+C01974,2023-09-03,Silver,Organic Search
+C01975,2023-10-19,Gold,Referral
+C01976,2021-12-18,Silver,Referral
+C01977,2021-04-07,Bronze,Social
+C01978,2021-02-03,Gold,Email
+C01979,2021-04-26,Silver,Paid Ads
+C01980,2023-08-16,Bronze,Social
+C01981,2022-02-23,Silver,Email
+C01982,2025-02-11,Gold,Organic Search
+C01983,2021-05-06,Silver,Email
+C01984,2024-03-08,Silver,Email
+C01985,2021-10-31,Bronze,Social
+C01986,2024-09-20,Bronze,Organic Search
+C01987,2023-10-20,Gold,Organic Search
+C01988,2022-03-13,Gold,Paid Ads
+C01989,2022-12-18,Bronze,Email
+C01990,2023-08-23,Gold,Social
+C01991,2024-01-13,Gold,Social
+C01992,2025-09-27,Bronze,Social
+C01993,2021-07-06,Silver,Email
+C01994,2025-07-11,Silver,Referral
+C01995,2024-09-27,Silver,Referral
+C01996,2022-02-05,Bronze,Social
+C01997,2022-01-21,Bronze,Referral
+C01998,2025-02-06,Silver,Email
+C01999,2024-11-24,Silver,Social
+C02000,2023-01-21,Silver,Email
+C02001,2024-04-30,Bronze,Organic Search
+C02002,2023-09-07,Silver,Organic Search
+C02003,2025-02-22,Silver,Paid Ads
+C02004,2023-01-04,Bronze,Paid Ads
+C02005,2024-08-19,Silver,Organic Search
+C02006,2022-05-09,Bronze,Referral
+C02007,2021-05-08,Silver,Email
+C02008,2021-04-16,Gold,Referral
+C02009,2024-12-20,Bronze,Organic Search
+C02010,2021-10-27,Bronze,Paid Ads
+C02011,2024-05-12,Bronze,Organic Search
+C02012,2021-03-28,Bronze,Organic Search
+C02013,2024-05-05,Bronze,Referral
+C02014,2022-02-28,Bronze,Organic Search
+C02015,2023-07-22,Silver,Social
+C02016,2025-05-20,Silver,Referral
+C02017,2024-03-31,Platinum,Paid Ads
+C02018,2022-01-07,Bronze,Email
+C02019,2024-05-05,Bronze,Referral
+C02020,2023-11-21,Silver,Paid Ads
+C02021,2025-03-18,Bronze,Social
+C02022,2021-03-14,Bronze,Social
+C02023,2022-04-16,Bronze,Social
+C02024,2023-09-02,Bronze,Paid Ads
+C02025,2025-03-24,Bronze,Referral
+C02026,2022-12-18,Silver,Referral
+C02027,2023-09-16,Gold,Referral
+C02028,2022-09-15,Bronze,Paid Ads
+C02029,2025-01-04,Bronze,Organic Search
+C02030,2025-02-14,Gold,Referral
+C02031,2022-10-22,Silver,Email
+C02032,2021-08-20,Platinum,Social
+C02033,2021-07-08,Silver,Organic Search
+C02034,2022-08-03,Gold,Social
+C02035,2021-06-24,Gold,Email
+C02036,2023-04-20,Gold,Paid Ads
+C02037,2025-05-15,Bronze,Paid Ads
+C02038,2022-08-23,Silver,Referral
+C02039,2023-11-22,Gold,Social
+C02040,2025-05-05,Platinum,Organic Search
+C02041,2025-11-08,Platinum,Social
+C02042,2021-10-08,Silver,Social
+C02043,2025-11-02,Bronze,Paid Ads
+C02044,2022-08-29,Gold,Referral
+C02045,2024-05-30,Bronze,Paid Ads
+C02046,2022-09-24,Bronze,Email
+C02047,2024-10-07,Gold,Email
+C02048,2024-05-25,Silver,Referral
+C02049,2021-09-03,Platinum,Email
+C02050,2025-01-02,Silver,Organic Search
+C02051,2021-05-22,Gold,Referral
+C02052,2024-11-13,Bronze,Email
+C02053,2024-01-21,Bronze,Referral
+C02054,2023-11-17,Gold,Organic Search
+C02055,2023-04-17,Gold,Referral
+C02056,2021-09-08,Gold,Email
+C02057,2023-06-27,Silver,Referral
+C02058,2022-11-11,Gold,Social
+C02059,2025-05-05,Silver,Referral
+C02060,2025-11-26,Bronze,Organic Search
+C02061,2021-02-02,Gold,Social
+C02062,2023-01-10,Bronze,Referral
+C02063,2025-03-18,Bronze,Organic Search
+C02064,2022-01-16,Bronze,Email
+C02065,2025-07-02,Bronze,Referral
+C02066,2021-07-16,Gold,Organic Search
+C02067,2021-04-30,Silver,Organic Search
+C02068,2022-04-16,Bronze,Social
+C02069,2022-08-25,Gold,Referral
+C02070,2022-08-08,Bronze,Email
+C02071,2025-08-01,Platinum,Email
+C02072,2024-07-20,Silver,Email
+C02073,2022-12-17,Gold,Organic Search
+C02074,2022-05-06,Silver,Social
+C02075,2024-05-08,Silver,Referral
+C02076,2024-02-23,Bronze,Referral
+C02077,2022-11-28,Bronze,Paid Ads
+C02078,2021-05-26,Platinum,Referral
+C02079,2021-10-30,Silver,Email
+C02080,2024-11-25,Bronze,Paid Ads
+C02081,2025-11-13,Bronze,Referral
+C02082,2025-09-26,Bronze,Paid Ads
+C02083,2023-10-17,Bronze,Paid Ads
+C02084,2022-08-14,Bronze,Email
+C02085,2024-12-21,Silver,Organic Search
+C02086,2021-05-20,Bronze,Email
+C02087,2022-03-19,Silver,Social
+C02088,2024-10-19,Silver,Paid Ads
+C02089,2022-06-09,Silver,Referral
+C02090,2024-09-24,Bronze,Paid Ads
+C02091,2023-11-22,Bronze,Referral
+C02092,2024-08-24,Bronze,Social
+C02093,2025-03-18,Bronze,Social
+C02094,2022-07-15,Bronze,Referral
+C02095,2022-06-14,Silver,Organic Search
+C02096,2023-08-08,Bronze,Social
+C02097,2022-02-24,Gold,Email
+C02098,2023-11-13,Silver,Organic Search
+C02099,2025-05-01,Bronze,Organic Search
+C02100,2025-08-24,Bronze,Email
+C02101,2025-08-26,Silver,Social
+C02102,2024-08-23,Bronze,Social
+C02103,2025-06-08,Silver,Paid Ads
+C02104,2025-08-04,Bronze,Organic Search
+C02105,2025-03-09,Bronze,Email
+C02106,2023-05-06,Platinum,Social
+C02107,2021-12-15,Bronze,Social
+C02108,2021-08-03,Bronze,Email
+C02109,2024-10-29,Bronze,Organic Search
+C02110,2022-07-11,Silver,Email
+C02111,2022-09-15,Bronze,Organic Search
+C02112,2021-03-20,Bronze,Organic Search
+C02113,2023-05-08,Silver,Email
+C02114,2025-08-18,Silver,Paid Ads
+C02115,2025-04-10,Bronze,Organic Search
+C02116,2023-01-21,Gold,Email
+C02117,2023-05-23,Bronze,Social
+C02118,2025-05-06,Bronze,Referral
+C02119,2022-05-07,Silver,Social
+C02120,2024-12-01,Platinum,Referral
+C02121,2024-09-04,Gold,Email
+C02122,2023-09-02,Silver,Social
+C02123,2021-04-30,Bronze,Paid Ads
+C02124,2021-01-11,Gold,Referral
+C02125,2021-08-19,Silver,Social
+C02126,2021-07-09,Platinum,Social
+C02127,2022-05-11,Platinum,Paid Ads
+C02128,2024-05-21,Silver,Organic Search
+C02129,2024-11-18,Silver,Social
+C02130,2025-07-30,Bronze,Paid Ads
+C02131,2021-11-04,Silver,Referral
+C02132,2025-11-24,Bronze,Social
+C02133,2021-01-27,Silver,Email
+C02134,2024-01-25,Silver,Referral
+C02135,2025-02-13,Gold,Email
+C02136,2022-10-07,Silver,Paid Ads
+C02137,2024-03-10,Bronze,Referral
+C02138,2024-10-02,Bronze,Email
+C02139,2025-10-10,Bronze,Referral
+C02140,2025-06-23,Gold,Referral
+C02141,2021-08-04,Gold,Social
+C02142,2023-03-13,Gold,Paid Ads
+C02143,2024-09-27,Platinum,Organic Search
+C02144,2021-11-14,Silver,Social
+C02145,2023-04-25,Silver,Social
+C02146,2025-11-24,Bronze,Organic Search
+C02147,2025-08-09,Silver,Email
+C02148,2022-01-22,Gold,Email
+C02149,2025-03-29,Silver,Social
+C02150,2024-02-20,Bronze,Email
+C02151,2021-03-17,Silver,Email
+C02152,2025-07-27,Gold,Paid Ads
+C02153,2023-04-05,Silver,Referral
+C02154,2022-02-19,Platinum,Referral
+C02155,2024-03-14,Bronze,Email
+C02156,2022-05-05,Gold,Organic Search
+C02157,2025-10-24,Bronze,Paid Ads
+C02158,2022-07-06,Bronze,Organic Search
+C02159,2024-03-06,Silver,Organic Search
+C02160,2024-12-08,Bronze,Paid Ads
+C02161,2023-08-16,Bronze,Paid Ads
+C02162,2023-03-16,Gold,Email
+C02163,2022-12-17,Platinum,Organic Search
+C02164,2024-05-04,Bronze,Paid Ads
+C02165,2022-11-18,Silver,Email
+C02166,2023-11-16,Bronze,Paid Ads
+C02167,2022-04-24,Bronze,Referral
+C02168,2025-07-08,Bronze,Social
+C02169,2021-05-17,Silver,Paid Ads
+C02170,2025-06-30,Gold,Referral
+C02171,2021-05-21,Platinum,Referral
+C02172,2025-12-24,Bronze,Organic Search
+C02173,2025-06-15,Silver,Social
+C02174,2024-11-04,Silver,Organic Search
+C02175,2022-10-24,Silver,Social
+C02176,2024-07-13,Bronze,Social
+C02177,2022-11-24,Bronze,Paid Ads
+C02178,2023-02-19,Gold,Referral
+C02179,2022-07-29,Gold,Referral
+C02180,2022-06-04,Silver,Organic Search
+C02181,2024-09-16,Silver,Paid Ads
+C02182,2022-12-22,Bronze,Social
+C02183,2025-05-10,Bronze,Referral
+C02184,2022-09-23,Bronze,Social
+C02185,2022-09-23,Bronze,Organic Search
+C02186,2023-11-10,Bronze,Email
+C02187,2022-01-01,Bronze,Referral
+C02188,2021-01-14,Gold,Email
+C02189,2024-03-11,Silver,Referral
+C02190,2024-08-21,Bronze,Referral
+C02191,2025-01-09,Bronze,Email
+C02192,2021-10-08,Bronze,Email
+C02193,2024-03-26,Gold,Referral
+C02194,2023-03-27,Gold,Email
+C02195,2023-09-30,Bronze,Paid Ads
+C02196,2025-11-04,Silver,Email
+C02197,2024-11-03,Silver,Social
+C02198,2023-06-27,Silver,Social
+C02199,2025-02-09,Silver,Organic Search
+C02200,2025-12-14,Bronze,Organic Search
+C02201,2023-09-05,Bronze,Email
+C02202,2021-06-09,Bronze,Social
+C02203,2023-08-16,Bronze,Paid Ads
+C02204,2021-10-22,Gold,Organic Search
+C02205,2022-12-28,Silver,Organic Search
+C02206,2024-02-25,Silver,Email
+C02207,2021-08-03,Bronze,Organic Search
+C02208,2025-04-09,Silver,Social
+C02209,2021-11-08,Bronze,Email
+C02210,2022-09-22,Gold,Paid Ads
+C02211,2022-03-24,Gold,Email
+C02212,2024-08-08,Bronze,Social
+C02213,2024-02-17,Silver,Social
+C02214,2024-09-16,Bronze,Paid Ads
+C02215,2022-12-02,Bronze,Paid Ads
+C02216,2024-01-24,Bronze,Referral
+C02217,2023-04-07,Silver,Social
+C02218,2025-05-02,Silver,Social
+C02219,2022-02-09,Bronze,Organic Search
+C02220,2022-03-26,Bronze,Referral
+C02221,2022-03-12,Bronze,Paid Ads
+C02222,2024-06-22,Bronze,Organic Search
+C02223,2024-03-10,Bronze,Social
+C02224,2023-01-19,Gold,Paid Ads
+C02225,2025-11-04,Bronze,Paid Ads
+C02226,2024-10-15,Silver,Paid Ads
+C02227,2021-03-15,Gold,Email
+C02228,2024-02-19,Bronze,Organic Search
+C02229,2022-12-11,Gold,Paid Ads
+C02230,2021-05-11,Silver,Organic Search
+C02231,2023-09-24,Gold,Organic Search
+C02232,2025-03-19,Gold,Paid Ads
+C02233,2024-11-21,Bronze,Paid Ads
+C02234,2023-12-17,Platinum,Email
+C02235,2023-11-21,Bronze,Email
+C02236,2021-07-12,Silver,Email
+C02237,2023-11-04,Bronze,Referral
+C02238,2024-02-11,Bronze,Paid Ads
+C02239,2021-10-24,Bronze,Paid Ads
+C02240,2023-03-27,Bronze,Organic Search
+C02241,2021-12-06,Silver,Social
+C02242,2021-05-23,Bronze,Social
+C02243,2021-07-19,Bronze,Paid Ads
+C02244,2024-12-27,Silver,Social
+C02245,2025-11-28,Bronze,Email
+C02246,2025-01-16,Bronze,Organic Search
+C02247,2021-06-23,Silver,Organic Search
+C02248,2025-07-19,Gold,Social
+C02249,2022-07-26,Silver,Paid Ads
+C02250,2024-03-28,Gold,Email
+C02251,2023-01-19,Gold,Paid Ads
+C02252,2025-09-18,Gold,Organic Search
+C02253,2022-03-16,Platinum,Referral
+C02254,2022-12-26,Silver,Organic Search
+C02255,2023-08-30,Bronze,Referral
+C02256,2022-03-24,Bronze,Email
+C02257,2024-11-10,Silver,Email
+C02258,2022-04-03,Bronze,Paid Ads
+C02259,2025-10-09,Silver,Referral
+C02260,2021-05-05,Bronze,Paid Ads
+C02261,2021-08-16,Bronze,Social
+C02262,2024-04-27,Bronze,Social
+C02263,2024-07-02,Silver,Social
+C02264,2021-06-07,Silver,Organic Search
+C02265,2022-03-12,Silver,Referral
+C02266,2021-12-11,Gold,Email
+C02267,2025-08-22,Silver,Referral
+C02268,2024-07-09,Silver,Email
+C02269,2023-10-19,Bronze,Paid Ads
+C02270,2023-08-15,Gold,Email
+C02271,2022-11-26,Silver,Email
+C02272,2025-05-01,Platinum,Referral
+C02273,2021-04-19,Bronze,Paid Ads
+C02274,2025-10-25,Silver,Organic Search
+C02275,2025-12-20,Bronze,Referral
+C02276,2025-10-03,Gold,Paid Ads
+C02277,2024-11-24,Bronze,Email
+C02278,2024-08-27,Bronze,Paid Ads
+C02279,2024-03-21,Bronze,Organic Search
+C02280,2024-12-09,Platinum,Paid Ads
+C02281,2021-12-31,Silver,Organic Search
+C02282,2023-01-20,Silver,Organic Search
+C02283,2024-02-11,Silver,Referral
+C02284,2022-07-12,Silver,Organic Search
+C02285,2021-03-05,Gold,Referral
+C02286,2024-08-18,Bronze,Social
+C02287,2022-06-17,Bronze,Social
+C02288,2024-02-22,Silver,Referral
+C02289,2025-10-19,Platinum,Paid Ads
+C02290,2023-11-15,Bronze,Paid Ads
+C02291,2025-09-13,Silver,Organic Search
+C02292,2025-04-11,Gold,Social
+C02293,2023-03-03,Silver,Referral
+C02294,2024-10-22,Gold,Email
+C02295,2025-02-22,Silver,Referral
+C02296,2024-09-11,Bronze,Paid Ads
+C02297,2022-02-17,Platinum,Social
+C02298,2023-05-08,Bronze,Paid Ads
+C02299,2024-03-10,Silver,Social
+C02300,2023-01-27,Gold,Organic Search
+C02301,2021-10-25,Silver,Social
+C02302,2024-11-27,Gold,Organic Search
+C02303,2021-10-02,Bronze,Organic Search
+C02304,2021-04-24,Silver,Referral
+C02305,2025-04-19,Gold,Organic Search
+C02306,2025-03-26,Silver,Paid Ads
+C02307,2024-06-04,Gold,Social
+C02308,2023-10-15,Bronze,Social
+C02309,2024-01-15,Bronze,Organic Search
+C02310,2023-12-25,Gold,Referral
+C02311,2025-10-04,Bronze,Organic Search
+C02312,2023-12-25,Bronze,Email
+C02313,2023-02-26,Silver,Social
+C02314,2024-06-18,Silver,Referral
+C02315,2021-05-28,Bronze,Paid Ads
+C02316,2021-10-13,Bronze,Organic Search
+C02317,2021-02-18,Bronze,Social
+C02318,2024-08-21,Gold,Paid Ads
+C02319,2022-03-30,Bronze,Email
+C02320,2021-04-15,Platinum,Email
+C02321,2022-02-20,Gold,Paid Ads
+C02322,2022-09-27,Gold,Paid Ads
+C02323,2022-02-08,Gold,Paid Ads
+C02324,2025-12-11,Bronze,Organic Search
+C02325,2024-01-03,Gold,Paid Ads
+C02326,2022-03-25,Bronze,Social
+C02327,2024-06-09,Gold,Social
+C02328,2024-09-09,Bronze,Referral
+C02329,2025-01-03,Bronze,Paid Ads
+C02330,2023-11-03,Platinum,Social
+C02331,2021-06-25,Bronze,Social
+C02332,2021-11-14,Silver,Email
+C02333,2025-05-28,Bronze,Referral
+C02334,2025-11-15,Gold,Paid Ads
+C02335,2023-09-26,Platinum,Email
+C02336,2022-02-03,Bronze,Referral
+C02337,2024-08-03,Bronze,Social
+C02338,2024-12-01,Bronze,Organic Search
+C02339,2024-04-19,Bronze,Paid Ads
+C02340,2022-06-17,Silver,Email
+C02341,2023-08-26,Bronze,Referral
+C02342,2021-08-13,Bronze,Organic Search
+C02343,2021-11-17,Platinum,Social
+C02344,2025-01-06,Bronze,Paid Ads
+C02345,2025-08-19,Bronze,Organic Search
+C02346,2022-02-20,Bronze,Referral
+C02347,2022-04-21,Gold,Organic Search
+C02348,2024-11-12,Bronze,Organic Search
+C02349,2024-09-14,Platinum,Organic Search
+C02350,2022-05-11,Silver,Email
+C02351,2023-05-24,Platinum,Social
+C02352,2022-11-06,Gold,Paid Ads
+C02353,2023-09-08,Silver,Paid Ads
+C02354,2021-01-12,Bronze,Paid Ads
+C02355,2021-03-17,Silver,Referral
+C02356,2023-11-06,Silver,Social
+C02357,2024-02-08,Bronze,Social
+C02358,2022-06-21,Silver,Social
+C02359,2021-02-19,Silver,Email
+C02360,2021-02-19,Bronze,Paid Ads
+C02361,2024-09-22,Silver,Paid Ads
+C02362,2025-03-20,Silver,Paid Ads
+C02363,2024-04-04,Bronze,Organic Search
+C02364,2021-03-17,Gold,Email
+C02365,2022-08-19,Platinum,Organic Search
+C02366,2024-08-27,Gold,Referral
+C02367,2024-10-15,Platinum,Email
+C02368,2023-05-02,Gold,Organic Search
+C02369,2025-04-20,Platinum,Paid Ads
+C02370,2022-10-10,Silver,Paid Ads
+C02371,2021-05-22,Bronze,Referral
+C02372,2025-02-04,Bronze,Referral
+C02373,2025-01-15,Bronze,Social
+C02374,2024-05-30,Bronze,Referral
+C02375,2025-08-02,Platinum,Referral
+C02376,2021-01-30,Gold,Social
+C02377,2024-08-09,Bronze,Organic Search
+C02378,2024-11-01,Bronze,Paid Ads
+C02379,2023-01-05,Gold,Social
+C02380,2022-12-04,Gold,Referral
+C02381,2022-01-06,Gold,Paid Ads
+C02382,2023-02-15,Silver,Organic Search
+C02383,2023-12-18,Bronze,Social
+C02384,2024-05-27,Platinum,Organic Search
+C02385,2021-07-31,Platinum,Social
+C02386,2021-04-19,Bronze,Email
+C02387,2025-07-18,Bronze,Organic Search
+C02388,2023-04-29,Gold,Email
+C02389,2022-05-10,Silver,Social
+C02390,2024-06-23,Bronze,Email
+C02391,2022-04-21,Silver,Social
+C02392,2025-02-17,Bronze,Social
+C02393,2022-04-30,Bronze,Organic Search
+C02394,2022-05-07,Platinum,Organic Search
+C02395,2022-07-11,Bronze,Social
+C02396,2025-01-08,Bronze,Social
+C02397,2024-12-20,Bronze,Social
+C02398,2024-04-23,Gold,Organic Search
+C02399,2022-06-06,Gold,Email
+C02400,2024-07-05,Bronze,Organic Search
+C02401,2025-10-26,Bronze,Organic Search
+C02402,2022-02-26,Bronze,Social
+C02403,2025-01-04,Platinum,Social
+C02404,2024-06-22,Bronze,Paid Ads
+C02405,2022-03-17,Bronze,Organic Search
+C02406,2022-05-17,Silver,Referral
+C02407,2024-06-14,Silver,Referral
+C02408,2021-08-26,Bronze,Organic Search
+C02409,2025-12-18,Silver,Referral
+C02410,2021-08-30,Silver,Paid Ads
+C02411,2023-09-25,Gold,Email
+C02412,2023-02-08,Silver,Organic Search
+C02413,2025-01-28,Gold,Email
+C02414,2024-04-01,Silver,Organic Search
+C02415,2022-03-25,Bronze,Social
+C02416,2025-08-30,Silver,Email
+C02417,2025-02-06,Bronze,Email
+C02418,2022-10-04,Platinum,Organic Search
+C02419,2025-01-26,Gold,Organic Search
+C02420,2025-03-23,Silver,Referral
+C02421,2023-10-18,Bronze,Referral
+C02422,2022-04-14,Gold,Organic Search
+C02423,2021-12-15,Bronze,Email
+C02424,2021-10-21,Bronze,Social
+C02425,2022-09-10,Bronze,Referral
+C02426,2023-01-04,Bronze,Organic Search
+C02427,2025-10-01,Gold,Referral
+C02428,2024-06-13,Bronze,Email
+C02429,2023-09-24,Bronze,Social
+C02430,2022-06-14,Bronze,Social
+C02431,2024-08-22,Bronze,Social
+C02432,2022-09-10,Bronze,Email
+C02433,2021-02-16,Silver,Email
+C02434,2025-12-23,Silver,Organic Search
+C02435,2024-07-23,Gold,Social
+C02436,2022-12-06,Bronze,Organic Search
+C02437,2023-06-23,Bronze,Organic Search
+C02438,2023-02-07,Bronze,Social
+C02439,2021-06-19,Platinum,Social
+C02440,2024-08-30,Bronze,Referral
+C02441,2021-10-14,Gold,Organic Search
+C02442,2021-11-10,Silver,Organic Search
+C02443,2023-07-30,Bronze,Referral
+C02444,2022-04-09,Bronze,Referral
+C02445,2022-02-08,Bronze,Social
+C02446,2023-04-09,Silver,Organic Search
+C02447,2023-05-17,Bronze,Email
+C02448,2021-01-01,Silver,Social
+C02449,2024-12-07,Gold,Social
+C02450,2022-02-09,Gold,Social
+C02451,2022-05-09,Silver,Email
+C02452,2025-01-22,Gold,Organic Search
+C02453,2024-10-22,Bronze,Referral
+C02454,2021-12-12,Platinum,Referral
+C02455,2021-04-15,Bronze,Social
+C02456,2023-11-06,Silver,Referral
+C02457,2024-08-02,Bronze,Social
+C02458,2022-03-18,Silver,Referral
+C02459,2021-07-12,Bronze,Email
+C02460,2021-02-24,Silver,Organic Search
+C02461,2025-02-17,Bronze,Social
+C02462,2021-04-13,Bronze,Paid Ads
+C02463,2024-05-30,Gold,Social
+C02464,2024-06-20,Silver,Email
+C02465,2025-11-18,Bronze,Organic Search
+C02466,2022-08-25,Bronze,Social
+C02467,2025-06-15,Silver,Social
+C02468,2024-12-23,Gold,Email
+C02469,2025-01-08,Silver,Referral
+C02470,2025-07-23,Silver,Referral
+C02471,2025-09-20,Bronze,Organic Search
+C02472,2023-05-12,Bronze,Organic Search
+C02473,2022-06-11,Bronze,Organic Search
+C02474,2022-05-16,Bronze,Referral
+C02475,2023-09-01,Platinum,Paid Ads
+C02476,2022-02-15,Platinum,Paid Ads
+C02477,2022-06-03,Silver,Paid Ads
+C02478,2021-04-12,Silver,Organic Search
+C02479,2022-03-18,Silver,Social
+C02480,2021-05-13,Gold,Paid Ads
+C02481,2025-04-19,Bronze,Social
+C02482,2024-11-25,Bronze,Organic Search
+C02483,2023-07-30,Silver,Email
+C02484,2024-11-13,Bronze,Social
+C02485,2025-08-30,Gold,Social
+C02486,2023-05-07,Platinum,Referral
+C02487,2023-08-01,Silver,Paid Ads
+C02488,2024-10-03,Silver,Paid Ads
+C02489,2023-11-16,Platinum,Paid Ads
+C02490,2024-08-03,Bronze,Email
+C02491,2025-02-15,Bronze,Organic Search
+C02492,2024-04-27,Silver,Email
+C02493,2021-12-30,Silver,Referral
+C02494,2022-07-29,Bronze,Organic Search
+C02495,2023-10-03,Bronze,Referral
+C02496,2024-06-29,Bronze,Social
+C02497,2024-01-03,Gold,Paid Ads
+C02498,2021-12-09,Gold,Organic Search
+C02499,2021-05-02,Gold,Paid Ads
+C02500,2023-08-25,Silver,Paid Ads
+C02501,2025-02-16,Silver,Referral
+C02502,2025-07-30,Gold,Email
+C02503,2021-05-28,Silver,Social
+C02504,2025-09-23,Gold,Paid Ads
+C02505,2025-04-26,Silver,Organic Search
+C02506,2023-12-14,Silver,Paid Ads
+C02507,2022-05-14,Silver,Referral
+C02508,2023-05-10,Bronze,Social
+C02509,2022-04-18,Bronze,Email
+C02510,2023-08-22,Bronze,Social
+C02511,2022-12-29,Gold,Email
+C02512,2025-03-18,Bronze,Organic Search
+C02513,2024-01-22,Bronze,Paid Ads
+C02514,2023-06-20,Silver,Organic Search
+C02515,2021-06-20,Gold,Referral
+C02516,2024-05-20,Bronze,Email
+C02517,2023-08-24,Bronze,Email
+C02518,2024-03-21,Silver,Organic Search
+C02519,2023-08-08,Silver,Organic Search
+C02520,2022-03-17,Platinum,Organic Search
+C02521,2024-08-10,Bronze,Organic Search
+C02522,2021-03-13,Gold,Social
+C02523,2024-12-28,Silver,Organic Search
+C02524,2023-02-09,Silver,Paid Ads
+C02525,2023-08-22,Bronze,Organic Search
+C02526,2025-08-30,Bronze,Social
+C02527,2023-11-08,Silver,Organic Search
+C02528,2022-05-24,Silver,Referral
+C02529,2023-05-18,Bronze,Referral
+C02530,2025-03-06,Silver,Paid Ads
+C02531,2022-12-23,Platinum,Referral
+C02532,2022-04-08,Bronze,Organic Search
+C02533,2024-01-15,Silver,Email
+C02534,2021-08-13,Bronze,Email
+C02535,2022-02-17,Bronze,Social
+C02536,2022-11-17,Bronze,Social
+C02537,2024-08-25,Silver,Referral
+C02538,2025-05-21,Bronze,Organic Search
+C02539,2023-11-06,Bronze,Paid Ads
+C02540,2022-05-06,Gold,Paid Ads
+C02541,2023-03-27,Gold,Social
+C02542,2021-04-30,Silver,Social
+C02543,2021-10-18,Bronze,Social
+C02544,2024-10-28,Bronze,Organic Search
+C02545,2025-07-11,Bronze,Referral
+C02546,2023-06-29,Bronze,Referral
+C02547,2024-08-21,Bronze,Referral
+C02548,2022-08-16,Bronze,Organic Search
+C02549,2024-09-20,Bronze,Email
+C02550,2022-06-27,Silver,Organic Search
+C02551,2024-05-05,Bronze,Referral
+C02552,2022-11-13,Gold,Paid Ads
+C02553,2025-06-16,Bronze,Paid Ads
+C02554,2021-08-14,Platinum,Email
+C02555,2024-06-26,Bronze,Paid Ads
+C02556,2022-06-30,Silver,Referral
+C02557,2024-08-01,Gold,Email
+C02558,2022-01-26,Bronze,Social
+C02559,2024-04-17,Bronze,Referral
+C02560,2025-08-12,Silver,Social
+C02561,2025-08-24,Bronze,Social
+C02562,2023-02-13,Silver,Email
+C02563,2024-07-21,Gold,Social
+C02564,2025-02-13,Gold,Organic Search
+C02565,2024-05-19,Silver,Organic Search
+C02566,2025-08-30,Silver,Email
+C02567,2022-12-13,Bronze,Social
+C02568,2022-09-23,Bronze,Organic Search
+C02569,2022-02-14,Bronze,Social
+C02570,2025-12-22,Silver,Email
+C02571,2023-01-17,Silver,Social
+C02572,2021-07-31,Gold,Email
+C02573,2021-08-26,Bronze,Paid Ads
+C02574,2025-08-04,Platinum,Social
+C02575,2022-03-27,Silver,Paid Ads
+C02576,2022-12-08,Bronze,Referral
+C02577,2025-06-18,Silver,Organic Search
+C02578,2023-05-19,Gold,Paid Ads
+C02579,2024-07-07,Silver,Organic Search
+C02580,2021-03-03,Bronze,Social
+C02581,2023-09-02,Bronze,Referral
+C02582,2023-08-29,Gold,Social
+C02583,2021-10-23,Silver,Organic Search
+C02584,2021-01-14,Platinum,Email
+C02585,2021-05-06,Silver,Paid Ads
+C02586,2023-10-18,Gold,Social
+C02587,2025-10-18,Gold,Referral
+C02588,2024-03-31,Silver,Organic Search
+C02589,2023-05-20,Bronze,Email
+C02590,2022-07-26,Bronze,Paid Ads
+C02591,2025-04-01,Silver,Social
+C02592,2023-03-18,Bronze,Paid Ads
+C02593,2023-12-14,Gold,Organic Search
+C02594,2021-05-02,Bronze,Social
+C02595,2023-03-22,Silver,Organic Search
+C02596,2022-05-01,Gold,Email
+C02597,2022-09-13,Platinum,Paid Ads
+C02598,2025-12-24,Silver,Organic Search
+C02599,2022-01-11,Gold,Referral
+C02600,2023-12-02,Silver,Paid Ads
